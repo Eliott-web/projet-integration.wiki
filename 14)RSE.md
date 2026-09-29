@@ -1,1 +1,0 @@
-Réflexions, analyses et actions dans le cadre du cours de Mme Hecquet.
