@@ -1,5 +1,5 @@
 # Fiche perso William Stevant
-* "intéressantes", c'est-à-dire qui fait intervenir des compétences pertinentes  
+* **intéressantes**, c'est-à-dire qui fait intervenir des compétences pertinentes  
 * pas trop courtes. (Même si en tant qu'US ce ne doit pas être trop gros.)  
 * décrites et implémentées par un seul étudiant, pour permettre de valider ses compétences (ce n'est pas scrum)  
 * relativement prioritaires, pour qu'elle soit réalisée tôt dans le projet  
