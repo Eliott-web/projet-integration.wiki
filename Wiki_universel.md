@@ -1,10 +1,8 @@
-# 🚀 Le titre
-
-> **DashPlatinium** — Dash board multifonction
+# **DashPlatinium** — Dash board multifonction
 
 ---
 
-## 0) 📌 Info de base et liens
+## 0) Info de base et liens
 
 ### 👥 Membres du groupe
 
