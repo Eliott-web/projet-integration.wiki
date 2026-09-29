@@ -1,4 +1,7 @@
-A. Membres du groupe + nom du projet + idée du projet
+A. 
+AERTS Justin | KINET  Rayan | OUEDRAOGO  Boinzemwendé Grâce | SAUVENIÈRE Eliott | STEVANT William | LAMAND Gaylor
+
+DashPlatinium: dash board multifonction
 
 B. lien vers le résumé des activités
 
