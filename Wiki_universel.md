@@ -4,11 +4,11 @@
 
 ## 0) Info de base et liens
 
-### 👥 Membres du groupe
+### Membres du groupe
 
 **AERTS Justin** | **KINET Rayan** | **OUEDRAOGO Boinzemwendé Grâce** | **SAUVENIÈRE Eliott** | **STEVANT William** | **LAMAND Gaylor**
 
-### 🔗 Liens utiles
+### Liens utiles
 
 **B.** lien vers le résumé des activités  
 **C.** lien vers l'application  
@@ -18,11 +18,14 @@
 
 ---
 
-## 1) 👤 Client
+## 1) Client
+Marc Migon
 
 ### A. Description du client
+Administrateur des serres de l'UCL
 
-### B. Desciption des utilisateurs cibles
+### B. Description des utilisateurs cibles
+Les personnes n'aillant pas de jardin ou d'espace pour une serre
 
 ### C. Réunions avec le client
 
@@ -30,17 +33,17 @@ Liste des réunions avec le client + liste des questions préparées pour ces r�
 
 ---
 
-## 2) 🎯 Projet
+## 2) Projet
 
-### A. Description du projet
+### A.1 Description du projet
 
-Description textuelle complète permettant de **BIEN comprendre l'objectif du projet**
+Création d'une serre miniature connectée pouvant monitorer la température et l'humidité, et gérer l'arrosage et l'aération.
 
-### A (suite). Maquettes ou schémas en support
+### A.2 Maquettes ou schémas en support
 
-### B. Objectif / valeur ajoutée
+### B. Objectifs / valeur ajoutée
 
-Objectif / valeur ajoutée du projet pour le client et par rapport au solutions existantes
+1) Possibilité de gérer à distance la serre et de visualiser nos consommations et évolution des plantes
 
 ### C. Contraintes
 
@@ -48,9 +51,9 @@ Liste des contraintes (techniques, financières, technologiques, utilisateurs, �
 
 ---
 
-## 3) 📋 Backlog
+## 3) Backlog
 
-Vous pouvez choisir l'outil où écrire le backlog (Github project, Wiki, Excel, Asana, …)
+Dans le Github Project
 
 > Il faut cependant pouvoir y accéder directement depuis le wiki via un lien.  
 > Il faut être capable de parcourir aisément et dans l'ordre de priorité toutes les US du projet.  
