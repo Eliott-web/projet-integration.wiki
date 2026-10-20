@@ -6,7 +6,12 @@
 
 ### Membres du groupe
 
-**AERTS Justin** | **KINET Rayan** | **OUEDRAOGO Boinzemwendé Grâce** | **SAUVENIÈRE Eliott** | **STEVANT William** | **LAMAND Gaylor**
+- **AERTS Justin**
+- **KINET Rayan**
+- **OUEDRAOGO Boinzemwendé Grâce**
+- **SAUVENIÈRE Eliott**
+- **STEVANT William**
+- **LAMAND Gaylor**
 
 ### Liens utiles
 
@@ -88,31 +93,12 @@ Les personnes voulant cultiver leurs propre légume chez eux mais qui manque de 
 - Affichage schéma Dashboard
 - Allumer/Eteindre l'écran
 
-Au fur et à mesure, description suffisante des User Stories les plus prioritaire, avec une attention toute particulière pour les US personnelles.
-
-**Pour rappel :**
-
-- Bon découpage, triées, avec code unique approprié pour une US
-- Titre clair et complet
-- Epic auquel elle appartient
-- Estimation de la valeur de la US pour le client
-- Description claire et complète avec maquettes
-- Liste des critères d'acceptation (definition of done) idéalement sous forme de scénarios
-
-### ⏳ Avant (voire pendant) le sprint planning meeting
-
-- Liste et analyse technique de ce qui est nécessaire à savoir pour bien réaliser la US comme attendu
-- Décomposition de la US en sous-tâches techniques
-
-### 🗓️ Pendant le sprint planning meeting
-
-- Estimation de la complexité de la US (en points, voire en heures)
-
----
-
 ## 4) 🔗 Intégration
-
-Expliquer clairement quels sont les aspects "intégration" dans votre projet et quelles sont les compétences de la formation impliquées.
+Notre projet regroupe de nombreuse matiere vue en cours comme : 
+- l'électronique pour tout ce ce qui est capteur et recuperation de données,
+- Dev pour tout ce qui est de l'affichage, et instruction a passer au hardware
+- gestion de donné pour le stockage des données
+- Secutité pour la protection de notre systeme
 
 ---
 
