@@ -47,25 +47,27 @@ Création d'une serre miniature connectée pouvant monitorer la température et 
 
 ### C. Contraintes
 
-Liste des contraintes (techniques, financières, technologiques, utilisateurs, …)
-
+Réussir a réalisé toutes nos taches dans une serre miniature.
 ---
 
 ## 3) Backlog
 
-Dans le Github Project
-
-> Il faut cependant pouvoir y accéder directement depuis le wiki via un lien.  
-> Il faut être capable de parcourir aisément et dans l'ordre de priorité toutes les US du projet.  
-> Il est intéressant de commencer par découper d'abord en Epic (gros groupe de fonctionnalités liées à un concept)
+Dans le [Github Project](https://github.com/users/Eliott-web/projects/8)
 
 ### A. Types d'utilisateurs
-
-Liste et description des différents types d'utilisateurs
+Les personnes voulant cultiver leurs propre légume chez eux mais qui manque de place et de temps pour s'en occuper.
 
 ### B. Epic
-
-Liste des Epic imaginés
+1. temperature
+2. humidité
+3. eau
+4. fenetre
+5. luminosité
+6. automatisation 
+7. alerte
+8. pompe
+9. dashboard
+10. appareil afficheur
 
 ### C. User Stories
 
