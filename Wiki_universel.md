@@ -94,75 +94,39 @@ Les personnes voulant cultiver leurs propre légume chez eux mais qui manque de 
 - Allumer/Eteindre l'écran
 
 ## 4) 🔗 Intégration
-Notre projet regroupe de nombreuse matiere vue en cours comme : 
-- l'électronique pour tout ce ce qui est capteur et recuperation de données,
-- Dev pour tout ce qui est de l'affichage, et instruction a passer au hardware
-- gestion de donné pour le stockage des données
-- Secutité pour la protection de notre systeme
+Notre projet regroupe de nombreuses matières vues en cours comme : 
+- l'électronique pour tout ce ce qui est capteur et récupération de données,
+- Dev pour tout ce qui est de l'affichage, et instructions à passer au hardware
+- gestion de données pour le stockage des données
+- Sécurité pour la protection de notre système
 
 ---
 
 ## 5) 🔄 Sprints
+### A. Sprint Planning Meeting
+Chaque semaine, nous désignons un nouveau Scrum Master durant cette réunion et nous décidons de quel US nous allons réaliser durant le sprint. Nous estimons notre vélocité pour savoir quoi réaliser.
 
-Pour **CHAQUE sprint**,
+### B. Sprint Review 
+a chaque fin de sprint, nous presantons notre avancer au professeur
 
-Chacun des aspects ci-dessous doivebt être traités,
-
-en indiquant le **NOM de l'étudiant RESPONSABLE** qui prend les notes et écrit le rapport.
-
-ainsi que les rôles joués pas chacun (Scrum master, Product Owner, …)  
-en indiquant bien la date, l'heure et les personnes présentes, la durée
-
-> **(5 * 4 = 20 points à traiter, chaque étudiant doit être responsable au minimum 3 fois, de 3 aspects différents.)**
-
-### A. Sprint Planning Meeting (+responsable)
-
-- liste des US choisies, total de point (ou heures)
-- lister les aspects intéressant du déroulement, les points de désaccord, si vous avez utiliser le sprint planning poker, etc…
-
-> **Note :** Toute l'équipe participe pour décider ensemble ce qui sera réalisé, en estimant ensemble le temps nécessaire pour réaliser une tâche.
-
-> **Note :** Les US susceptibles d'être intégrées au backlog doivent être bien préparées avant le sprint meeting. Attention à la Vélocité.
-
-### B. Daily Scrum Meeting (+responsable)
-
-- Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Avec quels outils ? Pour le daily Scrum et en dehors ?
-- Avez-vous eu l'occasion d'oganiser parfois des Daily Scrum Mettings ? Alternatives ? Quand vous rencontrez-vous ?
-
-> **Note :** essayer de garder un daily scrum court, que chacun présente brièvement ce qu'il a fait hier, ce qu'il fait aujourd'hui et sur quoi il aurait beoin d'aide.
-
-### C. Sprint Review (+responsable)
-
-- Comment s'est passé la démo ? Quels sont les commentaires et l'avis du client ?
-- Quel est l'impact sur la suite du projet ?
-
-> **Note :** essayer de rendre la démo agréable à regarder, réexpliquer le conrexte, monter que ça marche et que c'est utile, avec des scénarios qui ont du sens.
-
-> **L'objectif est de montrer le résultat obtenu, pas l'analyse ou les maquettes !**
-
-### D. Sprint Retrospective (+responsable)
-
-- Comment le sprint s'est-il déroulé ?
-- Quelles vélocité aviez-vous prévue ? A-t-elle été respectée ? Pourquoi ?
-- Qu'est-ce qui s'est bien passé
-- Qu'est-ce qui devrait ête changé ? Comment faire pour le changer ?
-- Que pensez-vous…
-  - des résultats obtenus ?
-  - de l'efficacité de l'équipe ? Des relations dans l'équipe ?
-  - de vos méthodes de tavail ? Des outils que vous utilisez ?
-  - de ce que vous pouriez faire pour améliorer votre productivité ?
-
-> Le fichier résumé des activités fourni, qui permet de bien comprendre l'état du projet et l'apport de chacun, à remplir par chacun avant les sprint retrospectives.
+### C. Sprint Retrospective (+responsable)
+Nous organisons une réunion en fin de sprint pour faire un récap de ce qu'il s'est bien et mal passé. Nous regardons si notre estimation de vélocité était correcte ou s'il faut la changer.
 
 ---
 
 ## 6) 💻 Technologies
+### Dev : 
+- Sequelize
+- React
+- jest
+- typescript
+- API REST
+- swagger
 
-Pour chaque technologie utilisée, la citer, expliquer son intérêt, justifier son choix
 
-Et donc lister, expliquer et comparer en indiquant directement vos sources les alternative envisageables (des tableaux roisés peuvent s'avérer efficace)
-
-**Par exemple :** backend, frontend, db, techno intégrée, capteurs, matériel électronique, serveurs, outils devops, outils testing, etc…
+### Electronique
+- MQTT : pour la comunication avec le site
+- Python
 
 ---
 
