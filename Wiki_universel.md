@@ -133,10 +133,8 @@ Nous organisons une réunion en fin de sprint pour faire un récap de ce qu'il s
 ## 7) 🛠️ Méthodologie
 
 ### A. Bonnes pratiques
-
-Quelles bonnes pratiques avez-vous décidé ensemble d'utiliser pour travailler ?
-
-Quels outils pour travailler et communiquer ? Quelles consignes de sécurité ? Pour gérer le matériel ?
+Nous accordons une tres grande importance a la communication. nous discutons en grande partie sur discord. 
+nous allons faire des branche pour chaque features, et de temps en temps quand notre projet est stable et sans bug, nous mergerons dans le main. nous allons aussi effectuer des testes unitaire et faire un github action pour automatiser le tout.
 
 ### B. Organisation du code
 
