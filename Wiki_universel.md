@@ -70,8 +70,23 @@ Les personnes voulant cultiver leurs propre légume chez eux mais qui manque de 
 10. appareil afficheur
 
 ### C. User Stories
-
-Liste ordonnée par ordre de priorité de toutes les User stories imaginées
+- Affichage Température
+- Affichage humidité  du sol
+- Affichage humidité  de l'air
+- Consomation d'eau
+- Gerer l'ouverture des fenêtres
+- Gerer la fermeture des fenêtres
+- Afficher l'état de la fenêtre
+- Mesurer la luminosité
+- Récuperation de l'heure
+- Alarme sonore en cas d'anomalie
+- Allumer la pompe
+- Eteindre la pompe
+- Bouton manuelle pompe
+- Option de rafraichissement
+- Affichage l'états des plantes
+- Affichage schéma Dashboard
+- Allumer/Eteindre l'écran
 
 Au fur et à mesure, description suffisante des User Stories les plus prioritaire, avec une attention toute particulière pour les US personnelles.
 
