@@ -66,6 +66,7 @@ il nous dit aussi que l'humidité du sol n'est absolument pas quelque chose d'es
 Création d'une serre miniature connectée pouvant monitorer la température et l'humidité, et gérer l'arrosage et l'aération.
 
 ### A.2 Maquettes ou schémas en support
+<img width="3821" height="782" alt="image" src="https://github.com/user-attachments/assets/4c34fdb2-2b96-4a06-84c4-35dbfbc9b6fc" />
 
 ### B. Objectifs / valeur ajoutée
 
