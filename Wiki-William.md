@@ -91,6 +91,21 @@ try:
 ...
 ```
 
+après quelques tentatives et ajustement, j'ai réussi a envoyer des requêtes au Raspberry depuis mon ordinateur pour ouvrir la fenêtre.
+
+### Fixage sur la serre.
+Maintenant que tout est prêt, il ne me reste plus qu'a imprimer un support pour le moteur qui lui permettrai de se fixer a la serre et donc d'ouvrir les fenêtre sans bougé.
+
+## Problème rencontré : 
+j'ai été confronté a beaucoup de bugs durant le développement de la V1 ce qui m'a forcé a réalisé énormément de teste avant de commencer réellement le développement du code.  
+
+par apres, quand j'ai du me lancer dans ma configuration du MQTT, j'ai encore été confronté a beaucoup de problèmes. j'ai été contraint de réapprendre ce que je croyais déjà comprendre de Mosquitto.  
+
+pour la V2 du programme, j'ai du y intégrer MQTT. a nouveau, tout n'a pas fonctionné du premier coup. je me suis donc aidé de plusieurs sources mais qui n'utilisait pas les même méthode, ce qui m'a value pas mal d'erreur et de temps a troubleshooter les problèmes
+
+et pour finir, j'ai du me lancer dans l'impression 3D, auquel je n'avais jamais touché avant. J'ai donc du consacré un temps considérable a apprendre la modélisation 3D et a prendre en main les outils de modélisation.
+
+## Utilisation de l'IA et des sources
 
 
 ***
