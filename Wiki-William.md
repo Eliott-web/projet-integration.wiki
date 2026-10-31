@@ -9,7 +9,91 @@ a cause d'un grand manque d'organisation du groupe, nous avons réelement commen
 j'ai donc commencer la réalisation de ces US qu'au début du 3eme sprint.
 
 ## Etapes réalisé : 
+En premier lieu, je me suis renseigné sur les servomoteur. énormément de sources était pour du micropython et non du python basique. une fois trouvé une doc utilisable, j'ai réalisé le branchemant de la doc et< j'ai commencé a faire des testes pour voir ce que je pouvais faire avec.  
+<img width="476" height="317" alt="image" src="https://github.com/user-attachments/assets/bf6263b7-7e02-49cc-853e-297948c197ee" />
 
+apres m'être familiarisé avec le servo moteur, j'ai commencer a rédigé un code pour que le moteur prenne un angle qui sera l'angle pour la fenetre ouverte et un autre pour quand la fenetre sera fermé. le code d'origine fonctionnais de maniere manuelle en appelant une fonction dans le code, pour changer l'état il fallait donc appeler l'autres fonctions.
+
+### [V1 du code](https://github.com/Eliott-web/projet-integration/commit/aa503d04249db5fa79fcd8d0b8201df78dd31a82) : 
+```python
+import RPi.GPIO as GPIO
+from time import sleep
+
+servoPIN = 18
+GPIO.setmode(GPIO.BCM)
+GPIO.setup(servoPIN, GPIO.OUT)
+
+p = GPIO.PWM(servoPIN, 50) # GPIO 17 for PWM with 50Hz
+p.start(12) # Initialization
+
+def open():
+  p.ChangeDutyCycle(6)
+  sleep(1)
+
+def close():
+  p.ChangeDutyCycle(12)
+  sleep(1)
+
+open()
+close()
+```
+### MQTT : 
+par apres, j'ai du amélioré le code pour pouvoir changer l'état de la fenêtre sans devoir modifié le code. Je me suis donc conserté avec le reste de l'équipe pour trouvé une technologie qui pourrais nous permettre facilement de communiquer entre le back-end de notre site et le Raspberry Pi Zéro. nous en avons conclus que la meilleur des choses a faire était d'utiliser MQTT avec Mosquitto car c'est ce que nous avons appris en cours.
+
+je me suis donc lancer dans la configuration de Mosquitto sur le raspberry Pi Zéro en faisant les fichiers de configurations, en créant un topic (`projet/serre/fenetre`) et un User pour les moteur des fenêtres, ...
+```conf
+listener 1883
+
+allow_anonymous false
+
+password_file /etc/mosquitto/passwd
+```
+
+### [V2 du code](https://github.com/Eliott-web/projet-integration/commit/a9f88c8c36c984bcaaab997ec8439e077db82237)
+apres avoir fini la configuration de Mosquitto, j'ai du modifié mon code pour pouvoir intégrer MQTT a celui-ci.
+```python
+...
+# MQTT
+BROKER = "localhost"
+PORT = 1883
+USERNAME = "fenetre"
+PASSWORD = 
+TOPIC = "projet/serre/fenetre"
+
+def on_connect(client, userdata, flags, reason_code, properties):
+  print(f"Connecttion avec code {reason_code}")
+  client.subscribe(TOPIC)
+  print("abonnement au topic reussi")
+
+def on_message(client, userdata, msg):
+  commande = msg.payload.decode("utf-8")
+  print(commande)
+  if commande == "open" :
+    open()
+
+  elif commande == "close" :
+    close()
+
+  else :
+    print("ERREUR pas la bonne commande")
+
+# client mqtt
+mqttc = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2)
+mqttc.username_pw_set(USERNAME, PASSWORD)
+mqttc.on_connect = on_connect
+mqttc.on_message = on_message
+
+# code
+try:
+  print("connection au broker")
+  mqttc.connect(BROKER, PORT, 60)
+  mqttc.loop_forever()
+...
+```
+
+
+
+***
 
 * **intéressantes**, c'est-à-dire qui fait intervenir des compétences pertinentes  
 * pas trop courtes. (Même si en tant qu'US ce ne doit pas être trop gros.)  
