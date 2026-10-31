@@ -30,11 +30,32 @@ Marc Migon
 Administrateur des serres de l'UCL
 
 ### B. Description des utilisateurs cibles
-Les personnes n'aillant pas de jardin ou d'espace pour une serre
+Les personnes n'aillant pas de jardin ou d'espace pour une serre et ou qu'il n'on pas le temps de s'occuper de leurs plantations.
 
 ### C. Réunions avec le client
+#### Réunion du mercredi 21/10. 
+il nous a renseigné sur ce qui existe deja dans le milieu (aria pour le millieux scientifique)
+il nous a aussi parler des problematique qu'il rencontrais : 
+- un ordinateur dois constament etre allumé pour heberger le système.
+- le système utilisé est très peux User friendly
 
-Liste des réunions avec le client + liste des questions préparées pour ces réunions + prises de notes de ces réunions
+Après lui avoir montrer la maquette de notre site web, il en était tres contant mais nous a donné quelques conseils pour la suite de notre projet.
+
+il nous a aussi signalé que les 2 paramètre les plus essentielles était la température et l'humidité.  
+- entre 20 - 25°C
+- période d'arrosage suivis de periode de sécheresse (il faut être régulier)
+- on peux utiliser une méthode d'arrosage vers le bas (système de marré), on remplis un bac d'eau dans le quel se trouve les plante et puis on vide la bac.
+
+Cependant, la luminosité peut être retravaillé dans notre projet car : 
+- l'unité utilisée sur la maquette n'est pas la bonne (Lux ->  µmole/m²)
+- on allume la lumiere pendant la journé et on la coupe la nuit
+- une simple led peux ne pas suffire 
+  - besoin d'un diffuseur de lumiere
+  - lumière RGB + UV + rouge lointain (voir materiel VGLED)
+
+il nous conseille aussi d'ajouter un système de ventilation qui asspirerais l'air frais de dehors plutot que de soufler l'air chaud a l'extérieur. la ventilation et les fenêtres doivent être allumé ou ouverte la nuit.
+
+il nous dit aussi que l'humidité du sol n'est absolument pas quelque chose d'essentiel.
 
 ---
 
