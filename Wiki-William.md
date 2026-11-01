@@ -1,18 +1,18 @@
 # Fiche perso William Stevant
 ## US Perso : 
-j'ai choisi de faire la gestion des fenêtres, ce qui regroupe 2 US tes similaires : 
-- Gerer l'ouverture des fenêtres #18
-- Gerer la fermeture des fenêtres #25
+J'ai choisi de faire la gestion des fenêtres, ce qui regroupe 2 US très similaires : 
+- Gerer l'ouverture des fenêtres [#18](http://github.com/Eliott-web/projet-integration/issues/18)
+- Gerer la fermeture des fenêtres [#25](https://github.com/Eliott-web/projet-integration/issues/25)
 
-## timing : 
-a cause d'un grand manque d'organisation du groupe, nous avons réelement commencer le travail qu'au 2eme sprint.  
-j'ai donc commencer la réalisation de ces US qu'au début du 3eme sprint.
+## Timing : 
+À cause d'un grand manque d'organisation du groupe, nous avons réellement commencé le travail qu'au 2ème sprint.  
+J'ai donc commencé la réalisation de ces US qu'au début du 3ème sprint.
 
-## Etapes réalisé : 
-En premier lieu, je me suis renseigné sur les servomoteur. énormément de sources était pour du micropython et non du python basique. une fois trouvé une doc utilisable, j'ai réalisé le branchemant de la doc et< j'ai commencé a faire des testes pour voir ce que je pouvais faire avec.  
+## Etapes réalisées : 
+En premier lieu, je me suis renseigné sur les servomoteurs. Énormément de sources étaient pour du micropython et non du python basique. Une fois trouvée une doc utilisable, j'ai réalisé le branchement de la doc et j'ai commencé à faire des tests pour voir ce que je pouvais faire avec.  
 <img width="476" height="317" alt="image" src="https://github.com/user-attachments/assets/bf6263b7-7e02-49cc-853e-297948c197ee" />
 
-apres m'être familiarisé avec le servo moteur, j'ai commencer a rédigé un code pour que le moteur prenne un angle qui sera l'angle pour la fenetre ouverte et un autre pour quand la fenetre sera fermé. le code d'origine fonctionnais de maniere manuelle en appelant une fonction dans le code, pour changer l'état il fallait donc appeler l'autres fonctions.
+Après m'être familiarisé avec le servomoteur, j'ai commencé à rédiger un code pour que le moteur prenne un angle qui sera l'angle pour la fenêtre ouverte et un autre pour quand la fenêtre sera fermée. Le code d'origine fonctionnait de manière manuelle en appelant une fonction dans le code, pour changer l'état il fallait donc appeler d'autres fonctions.
 
 ### [V1 du code](https://github.com/Eliott-web/projet-integration/commit/aa503d04249db5fa79fcd8d0b8201df78dd31a82) : 
 ```python
@@ -23,8 +23,8 @@ servoPIN = 18
 GPIO.setmode(GPIO.BCM)
 GPIO.setup(servoPIN, GPIO.OUT)
 
-p = GPIO.PWM(servoPIN, 50) # GPIO 17 for PWM with 50Hz
-p.start(12) # Initialization
+p = GPIO.PWM(servoPIN, 50) 
+p.start(12) 
 
 def open():
   p.ChangeDutyCycle(6)
@@ -37,10 +37,11 @@ def close():
 open()
 close()
 ```
-### MQTT : 
-par apres, j'ai du amélioré le code pour pouvoir changer l'état de la fenêtre sans devoir modifié le code. Je me suis donc conserté avec le reste de l'équipe pour trouvé une technologie qui pourrais nous permettre facilement de communiquer entre le back-end de notre site et le Raspberry Pi Zéro. nous en avons conclus que la meilleur des choses a faire était d'utiliser MQTT avec Mosquitto car c'est ce que nous avons appris en cours.
 
-je me suis donc lancer dans la configuration de Mosquitto sur le raspberry Pi Zéro en faisant les fichiers de configurations, en créant un topic (`projet/serre/fenetre`) et un User pour les moteur des fenêtres, ...
+### MQTT : 
+Par après, j'ai dû améliorer le code pour pouvoir changer l'état de la fenêtre sans devoir modifier le code. Je me suis donc concentré avec le reste de l'équipe pour trouver une technologie qui pourrait nous permettre facilement de communiquer entre le back-end de notre site et le Raspberry Pi Zéro. Nous en avons conclu que la meilleure des choses à faire était d'utiliser MQTT avec Mosquitto car c'est ce que nous avons appris en cours.
+
+Je me suis donc lancé dans la configuration de Mosquitto sur le Raspberry Pi Zéro en faisant les fichiers de configurations, en créant un topic (`projet/serre/fenêtre`) et un User pour les moteurs des fenêtres, ...
 ```conf
 listener 1883
 
@@ -50,7 +51,7 @@ password_file /etc/mosquitto/passwd
 ```
 
 ### [V2 du code](https://github.com/Eliott-web/projet-integration/commit/a9f88c8c36c984bcaaab997ec8439e077db82237)
-apres avoir fini la configuration de Mosquitto, j'ai du modifié mon code pour pouvoir intégrer MQTT a celui-ci.
+Après avoir fini la configuration de Mosquitto, j'ai dû modifier mon code pour pouvoir intégrer MQTT à celui-ci.
 ```python
 ...
 # MQTT
@@ -91,10 +92,10 @@ try:
 ...
 ```
 
-après quelques tentatives et ajustement, j'ai réussi a envoyer des requêtes au Raspberry depuis mon ordinateur pour ouvrir la fenêtre.
+Après quelques tentatives et ajustements, j'ai réussi à envoyer des requêtes au Raspberry depuis mon ordinateur pour ouvrir la fenêtre.
 
 ### [V3 du code](url)
-pour symplifier le choix de l'angle a effectué, j'ai décidé de rajouter une fonction qui convertirais directement le `DutyCycles` en degrées.
+Pour simplifier le choix de l'angle à effectuer, j'ai décidé de rajouter une fonction qui convertirait directement le `DutyCycles` en degrés.
 ```python
 def angle_to_percent (angle) :
   if angle > 180 or angle < 0 :
@@ -110,20 +111,23 @@ def angle_to_percent (angle) :
 ```
 
 ### Fixage sur la serre.
-Maintenant que tout est prêt, il ne me reste plus qu'a imprimer un support pour le moteur qui lui permettrai de se fixer a la serre et donc d'ouvrir les fenêtre sans bougé.
+Maintenant que tout est prêt, il ne me reste plus qu'à imprimer un support pour le moteur qui lui permettrait de se fixer à la serre et donc d'ouvrir les fenêtres sans bouger.
 
-## Problème rencontré : 
-j'ai été confronté a beaucoup de bugs durant le développement de la V1 ce qui m'a forcé a réalisé énormément de teste avant de commencer réellement le développement du code.  
+## Problèmes rencontrés : 
+J'ai été confronté à beaucoup de bugs durant le développement de la V1, ce qui m'a forcé à réaliser énormément de tests avant de commencer réellement le développement du code.  
 
-par apres, quand j'ai du me lancer dans ma configuration du MQTT, j'ai encore été confronté a beaucoup de problèmes. j'ai été contraint de réapprendre ce que je croyais déjà comprendre de Mosquitto.  
+Par après, quand j'ai dû me lancer dans ma configuration du MQTT, j'ai encore été confronté à beaucoup de problèmes. J'ai été contraint de réapprendre ce que je croyais déjà comprendre de Mosquitto.  
 
-pour la V2 du programme, j'ai du y intégrer MQTT. a nouveau, tout n'a pas fonctionné du premier coup. je me suis donc aidé de plusieurs sources mais qui n'utilisait pas les même méthode, ce qui m'a value pas mal d'erreur et de temps a troubleshooter les problèmes. ***de plus, apres l'utilisation de MQTT dans le code, le servomoteur a commencer a avoir des spasmes quand il attendais de recevoir des commandes.*** 
+Pour la V2 du programme, j'ai dû y intégrer MQTT. À nouveau, tout n'a pas fonctionné du premier coup. je me suis donc aidé de plusieurs sources mais qui n'utilisaient pas les mêmes méthodes, ce qui m'a valu pas mal d'erreurs et de temps à troubleshooter les problèmes. ***De plus, après l'utilisation de MQTT dans le code, le servomoteur a commencé à avoir des spasmes quand il attendait de recevoir des commandes.*** 
 
-***et pour finir, j'ai du me lancer dans l'impression 3D, auquel je n'avais jamais touché avant. J'ai donc du consacré un temps considérable a apprendre la modélisation 3D et a prendre en main les outils de modélisation.***
+***Et pour finir, j'ai dû me lancer dans l'impression 3D, à laquelle je n'avais jamais touché avant. J'ai donc dû consacré un temps considérable à apprendre la modélisation 3D et à prendre en main les outils de modélisation.***
 
 ## Utilisation des sources et de l'IA : 
-Pour mon US perso, j'ai essayer de me renseigner le plus possible sur internet et d'évité d'utiliser l'IA. Mais pour m'aider dans les taches de troubleshooting et la configuration de MQTT, je me suis aider de l'IA tout en cherchant aussi par moi même des solutions a mes probleme.
+Pour mon US perso, j'ai essayé de me renseigner le plus possible sur internet et d'éviter d'utiliser l'IA. Mais pour m'aider dans les tâches de troubleshooting et la configuration de MQTT, je me suis aidé de l'IA tout en cherchant aussi par moi-même des solutions à mes problèmes.
 
+Et concernant la rédaction de mon rapport, je me suis contenté de passer mon texte dans reverso pour m'assurer d'avoir un rapport sans fautes.
+
+### Sources : 
 [datasheet](https://www.alldatasheet.com/datasheet-pdf/view/1131873/ETC2/MG996R.html) d'un moteur proche de celui utilisé (je ne trouvais pas la bonne datasheet)
 [site](https://raspberry-pi.fr/servomoteur-raspberry-pi/) de raspbery pi pour utiliser les servomoteur
 [site](https://raspberrypi-tutorials.fr/controle-du-servo-moteur-de-raspberry-pi/) tutoriel pour utiliser les servomoteur sur raspberry
