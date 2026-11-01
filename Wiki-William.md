@@ -49,7 +49,7 @@ allow_anonymous false
 password_file /etc/mosquitto/passwd
 ```
 
-### [V2 du code](https://github.com/Eliott-web/projet-integration/commit/a9f88c8c36c984bcaaab997ec8439e077db82237)
+### [V3 du code](https://github.com/Eliott-web/projet-integration/commit/8b79b50a7c0dc2c96d6e847739d50aed61005565)
 apres avoir fini la configuration de Mosquitto, j'ai du modifié mon code pour pouvoir intégrer MQTT a celui-ci.
 ```python
 ...
