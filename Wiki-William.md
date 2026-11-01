@@ -94,7 +94,7 @@ try:
 
 Après quelques tentatives et ajustements, j'ai réussi à envoyer des requêtes au Raspberry depuis mon ordinateur pour ouvrir la fenêtre.
 
-### [V3 du code](url)
+### [V3 du code](https://github.com/Eliott-web/projet-integration/commit/8b79b50a7c0dc2c96d6e847739d50aed61005565)
 Pour simplifier le choix de l'angle à effectuer, j'ai décidé de rajouter une fonction qui convertirait directement le `DutyCycles` en degrés.
 ```python
 def angle_to_percent (angle) :
