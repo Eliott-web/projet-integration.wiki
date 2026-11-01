@@ -4,6 +4,14 @@ J'ai choisi de faire la gestion des fenêtres, ce qui regroupe 2 US très simila
 - Gerer l'ouverture des fenêtres [#18](http://github.com/Eliott-web/projet-integration/issues/18)
 - Gerer la fermeture des fenêtres [#25](https://github.com/Eliott-web/projet-integration/issues/25)
 
+L'aération de la serre est une chose très importante pour le projet. Durant le planning poker, nous y avons donc mis une importance de 110, mais après la réunion avec le client [du 21/10](https://github.com/Eliott-web/projet-integration/wiki/Wiki_universel#r%C3%A9union-du-mercredi-2110), il nous a prévenu que réguler le taux d'humidité et la température était essentiel pour la santé des plantes.
+
+### Les différents domaines des US : 
+Ces US nécessite de l'électronique pour l'utilisation des moteurs. On doit aussi pouvoir utiliser MQTT pour faire le lien entre le backend et le Raspberry.  
+Et pour finir, j'ai dû faire de l'impression 3D pour fixer le moteur à la serre.
+
+***
+
 ## Timing : 
 À cause d'un grand manque d'organisation du groupe, nous avons réellement commencé le travail qu'au 2ème sprint.  
 J'ai donc commencé la réalisation de ces US qu'au début du 3ème sprint.
@@ -113,6 +121,8 @@ def angle_to_percent (angle) :
 ### Fixage sur la serre.
 Maintenant que tout est prêt, il ne me reste plus qu'à imprimer un support pour le moteur qui lui permettrait de se fixer à la serre et donc d'ouvrir les fenêtres sans bouger.
 
+***
+
 ## Problèmes rencontrés : 
 J'ai été confronté à beaucoup de bugs durant le développement de la V1, ce qui m'a forcé à réaliser énormément de tests avant de commencer réellement le développement du code.  
 
@@ -128,12 +138,12 @@ Pour mon US perso, j'ai essayé de me renseigner le plus possible sur internet e
 Et concernant la rédaction de mon rapport, je me suis contenté de passer mon texte dans reverso pour m'assurer d'avoir un rapport sans fautes.
 
 ### Sources : 
-[datasheet](https://www.alldatasheet.com/datasheet-pdf/view/1131873/ETC2/MG996R.html) d'un moteur proche de celui utilisé (je ne trouvais pas la bonne datasheet)
-[site](https://raspberry-pi.fr/servomoteur-raspberry-pi/) de raspbery pi pour utiliser les servomoteur
-[site](https://raspberrypi-tutorials.fr/controle-du-servo-moteur-de-raspberry-pi/) tutoriel pour utiliser les servomoteur sur raspberry
-[Tutoriel](https://mschoeffler.com/2021/07/17/arduino-tutorial-mg-996r-servo-motor/) pour utiliser des servomoteur sur arduino (*tres peux utilisable car mauvais langage*)
-[Doc](https://pypi.org/project/paho-mqtt/) de la librerie python pour utiliser MQTT
-[Doc](https://forums.raspberrypi.com/viewtopic.php?t=331096) pour utilisé Mosquitto MQTT sur raspberry
+- [datasheet](https://www.alldatasheet.com/datasheet-pdf/view/1131873/ETC2/MG996R.html) d'un moteur proche de celui utilisé (je ne trouvais pas la bonne datasheet)  
+- [site](https://raspberry-pi.fr/servomoteur-raspberry-pi/) de raspbery pi pour utiliser les servomoteur  
+- [site](https://raspberrypi-tutorials.fr/controle-du-servo-moteur-de-raspberry-pi/) tutoriel pour utiliser les servomoteur sur raspberry  
+- [Tutoriel](https://mschoeffler.com/2021/07/17/arduino-tutorial-mg-996r-servo-motor/) pour utiliser des servomoteur sur arduino (*tres peux utilisable car mauvais langage*)  
+- [Doc](https://pypi.org/project/paho-mqtt/) de la librerie python pour utiliser MQTT  
+- [Doc](https://forums.raspberrypi.com/viewtopic.php?t=331096) pour utilisé Mosquitto MQTT sur raspberry  
 
 ***
 
