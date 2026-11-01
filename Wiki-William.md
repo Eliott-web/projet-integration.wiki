@@ -49,7 +49,7 @@ allow_anonymous false
 password_file /etc/mosquitto/passwd
 ```
 
-### [V3 du code](https://github.com/Eliott-web/projet-integration/commit/8b79b50a7c0dc2c96d6e847739d50aed61005565)
+### [V2 du code](https://github.com/Eliott-web/projet-integration/commit/a9f88c8c36c984bcaaab997ec8439e077db82237)
 apres avoir fini la configuration de Mosquitto, j'ai du modifié mon code pour pouvoir intégrer MQTT a celui-ci.
 ```python
 ...
@@ -93,6 +93,22 @@ try:
 
 après quelques tentatives et ajustement, j'ai réussi a envoyer des requêtes au Raspberry depuis mon ordinateur pour ouvrir la fenêtre.
 
+### [V3 du code](url)
+pour symplifier le choix de l'angle a effectué, j'ai décidé de rajouter une fonction qui convertirais directement le `DutyCycles` en degrées.
+```python
+def angle_to_percent (angle) :
+  if angle > 180 or angle < 0 :
+    return False
+
+  start = 2.5
+  end = 12.5
+  ratio = (end - start)/180 #Calcul ratio from angle to percent
+
+  angle_as_percent = angle * ratio
+
+  return start + angle_as_percent
+```
+
 ### Fixage sur la serre.
 Maintenant que tout est prêt, il ne me reste plus qu'a imprimer un support pour le moteur qui lui permettrai de se fixer a la serre et donc d'ouvrir les fenêtre sans bougé.
 
@@ -101,12 +117,19 @@ j'ai été confronté a beaucoup de bugs durant le développement de la V1 ce qu
 
 par apres, quand j'ai du me lancer dans ma configuration du MQTT, j'ai encore été confronté a beaucoup de problèmes. j'ai été contraint de réapprendre ce que je croyais déjà comprendre de Mosquitto.  
 
-pour la V2 du programme, j'ai du y intégrer MQTT. a nouveau, tout n'a pas fonctionné du premier coup. je me suis donc aidé de plusieurs sources mais qui n'utilisait pas les même méthode, ce qui m'a value pas mal d'erreur et de temps a troubleshooter les problèmes
+pour la V2 du programme, j'ai du y intégrer MQTT. a nouveau, tout n'a pas fonctionné du premier coup. je me suis donc aidé de plusieurs sources mais qui n'utilisait pas les même méthode, ce qui m'a value pas mal d'erreur et de temps a troubleshooter les problèmes. ***de plus, apres l'utilisation de MQTT dans le code, le servomoteur a commencer a avoir des spasmes quand il attendais de recevoir des commandes.*** 
 
-et pour finir, j'ai du me lancer dans l'impression 3D, auquel je n'avais jamais touché avant. J'ai donc du consacré un temps considérable a apprendre la modélisation 3D et a prendre en main les outils de modélisation.
+***et pour finir, j'ai du me lancer dans l'impression 3D, auquel je n'avais jamais touché avant. J'ai donc du consacré un temps considérable a apprendre la modélisation 3D et a prendre en main les outils de modélisation.***
 
-## Utilisation de l'IA et des sources
+## Utilisation des sources et de l'IA : 
+Pour mon US perso, j'ai essayer de me renseigner le plus possible sur internet et d'évité d'utiliser l'IA. Mais pour m'aider dans les taches de troubleshooting et la configuration de MQTT, je me suis aider de l'IA tout en cherchant aussi par moi même des solutions a mes probleme.
 
+[datasheet](https://www.alldatasheet.com/datasheet-pdf/view/1131873/ETC2/MG996R.html) d'un moteur proche de celui utilisé (je ne trouvais pas la bonne datasheet)
+[site](https://raspberry-pi.fr/servomoteur-raspberry-pi/) de raspbery pi pour utiliser les servomoteur
+[site](https://raspberrypi-tutorials.fr/controle-du-servo-moteur-de-raspberry-pi/) tutoriel pour utiliser les servomoteur sur raspberry
+[Tutoriel](https://mschoeffler.com/2021/07/17/arduino-tutorial-mg-996r-servo-motor/) pour utiliser des servomoteur sur arduino (*tres peux utilisable car mauvais langage*)
+[Doc](https://pypi.org/project/paho-mqtt/) de la librerie python pour utiliser MQTT
+[Doc](https://forums.raspberrypi.com/viewtopic.php?t=331096) pour utilisé Mosquitto MQTT sur raspberry
 
 ***
 
