@@ -85,10 +85,10 @@ Dans le [Github Project](https://github.com/users/Eliott-web/projects/8)
 Les personnes voulant cultiver leurs propre légume chez eux mais qui manque de place et de temps pour s'en occuper.
 
 ### B. Epic
-1. temperature
+1. température
 2. humidité
 3. eau
-4. fenetre
+4. fenêtre
 5. luminosité
 6. automatisation 
 7. alerte
@@ -101,25 +101,25 @@ Les personnes voulant cultiver leurs propre légume chez eux mais qui manque de 
 - Affichage humidité  du sol
 - Affichage humidité  de l'air
 - Consomation d'eau
-- Gerer l'ouverture des fenêtres
-- Gerer la fermeture des fenêtres
+- Gérer l'ouverture des fenêtres
+- Gérer la fermeture des fenêtres
 - Afficher l'état de la fenêtre
 - Mesurer la luminosité
-- Récuperation de l'heure
+- Récupération de l'heure
 - Alarme sonore en cas d'anomalie
 - Allumer la pompe
-- Eteindre la pompe
+- Éteindre la pompe
 - Bouton manuelle pompe
 - Option de rafraichissement
-- Affichage l'états des plantes
+- Affichage l’état des plantes
 - Affichage schéma Dashboard
-- Allumer/Eteindre l'écran
+- Allumer/Éteindre l'écran
 
 ## 4) 🔗 Intégration
 Notre projet regroupe de nombreuses matières vues en cours comme : 
-- l'électronique pour tout ce ce qui est capteur et récupération de données,
+- L'électronique pour tout ce ce qui est capteur et récupération de données,
 - Dev pour tout ce qui est de l'affichage, et instructions à passer au hardware
-- gestion de données pour le stockage des données
+- Gestion de données pour le stockage des données
 - Sécurité pour la protection de notre système
 
 ---
@@ -129,7 +129,7 @@ Notre projet regroupe de nombreuses matières vues en cours comme :
 Chaque semaine, nous désignons un nouveau Scrum Master durant cette réunion et nous décidons de quel US nous allons réaliser durant le sprint. Nous estimons notre vélocité pour savoir quoi réaliser.
 
 ### B. Sprint Review 
-a chaque fin de sprint, nous presantons notre avancer au professeur
+a chaque fin de sprint, nous présentons notre avancer au professeur
 
 ### C. Sprint Retrospective (+responsable)
 Nous organisons une réunion en fin de sprint pour faire un récap de ce qu'il s'est bien et mal passé. Nous regardons si notre estimation de vélocité était correcte ou s'il faut la changer.
@@ -137,26 +137,21 @@ Nous organisons une réunion en fin de sprint pour faire un récap de ce qu'il s
 ---
 
 ## 6) 💻 Technologies
-### Dev : 
-- Sequelize
-- React
-- jest
-- typescript
-- API REST
-- swagger
+Pour le développement de notre projet, nous utilisons plusieurs technologies complémentaires. 
 
+### DEV :
+React constitue notre bibliothèque principale pour le développement de l'interface utilisateur, tandis que Sequelize nous permet de gérer les interactions avec la base de données. Nous utilisons également TypeScript pour bénéficier d'un typage plus strict et améliorer la fiabilité du code.
+Pour la communication entre le frontend et le backend, nous avons opté pour une API REST. Swagger nous permet de documenter cette API et de faciliter son utilisation. Enfin, nous utilisons Jest pour effectuer nos tests et vérifier le bon fonctionnement de notre code.
 
-### Electronique
-- MQTT : pour la comunication avec le site
-- Python
+### Electronique :
+Pour la partie électronique de notre projet, nous utilisons Python pour le développement des différents programmes et la gestion des composants électroniques. Nous utilisons également le protocole MQTT pour assurer la communication et l'échange de données entre les composants électroniques et notre site web.
 
 ---
 
 ## 7) 🛠️ Méthodologie
 
 ### A. Bonnes pratiques
-Nous accordons une tres grande importance a la communication. nous discutons en grande partie sur discord. 
-nous allons faire des branche pour chaque features, et de temps en temps quand notre projet est stable et sans bug, nous mergerons dans le main. nous allons aussi effectuer des testes unitaire et faire un github action pour automatiser le tout.
+Nous accordons une très grande importance à la communication. Nous échangeons en grande partie sur discord Nous utilisons des branches pour chaque features, et quand elle se retrouve stable et sans bug, nous là mergeons dans le main. Nous effectuerons également des tests unitaires et utiliser un pipeline CI/CD afin d'automatiser le processus.
 
 ### B. Organisation du code
 
@@ -164,7 +159,8 @@ Comment votre code est-il organisé ? Quel linter est utilisé ? Quelles référ
 
 ### C. Git
 
-Comment votre git est-il utilisé ?
+Nous utilisons Git pour gérer les différentes versions de notre projet et permettre à toute l’équipe de rester à jour. Chaque nouvelle fonctionnalité est développée sur une branche dédiée, puis testée afin de vérifier sa stabilité avant d’être fusionnée dans la branche principale (main).
+Nous utilisons également GitHub pour héberger notre dépôt et faciliter le suivi des modifications ainsi que la collaboration entre les membres de l’équipe.
 
 ### D. Organisation du groupe
 
