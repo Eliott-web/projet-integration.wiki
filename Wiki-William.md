@@ -132,6 +132,13 @@ Pour la V2 du programme, j'ai dû y intégrer MQTT. À nouveau, tout n'a pas fon
 
 ***Et pour finir, j'ai dû me lancer dans l'impression 3D, à laquelle je n'avais jamais touché avant. J'ai donc dû consacré un temps considérable à apprendre la modélisation 3D et à prendre en main les outils de modélisation.***
 
+## Temps : 
+L'estimation du temps à l'origine était de 5h pour l'ouverture et la fermeture des fenêtres. Cependant, on n'avait pas pris en compte pas mal de choses comme : mettre en place le MQTT et l'impression de pièces pour fixer le moteur à la serre.
+
+Pour la réalisation du code et du MQTT, j'en ai eu pour 7h30. Cependant, pour la finalisation de mon US, l'apprentissage de l'impression 3D et la réalisation du modèle m'aura pris un temps considérable (h). 
+
+Donc la réalisation complète de mon US m'aura pris ...h, donc ...h de plus que l'estimation de départ (5 h). 
+
 ## Utilisation des sources et de l'IA : 
 Pour mon US perso, j'ai essayé de me renseigner le plus possible sur internet et d'éviter d'utiliser l'IA. Mais pour m'aider dans les tâches de troubleshooting et la configuration de MQTT, je me suis aidé de l'IA tout en cherchant aussi par moi-même des solutions à mes problèmes.
 
