@@ -6,7 +6,7 @@
 
 ### Membres du groupe
 
-- **AERTS Justin**
+- **AERTS Justin** | Caribouspatial
 - **KINET Rayan**
 - **OUEDRAOGO Boinzemwendé Grâce**
 - **SAUVENIÈRE Eliott**
