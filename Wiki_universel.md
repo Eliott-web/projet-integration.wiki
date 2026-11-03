@@ -125,14 +125,26 @@ Notre projet regroupe de nombreuses matières vues en cours comme :
 ---
 
 ## 5) 🔄 Sprints
-### A. Sprint Planning Meeting
-Chaque semaine, nous désignons un nouveau Scrum Master durant cette réunion et nous décidons de quel US nous allons réaliser durant le sprint. Nous estimons notre vélocité pour savoir quoi réaliser.
+### Sprint 1 : 
+durant ce sprint 1, nous nous sommes consentré sur la recherche d'idée de projet. nous sommes passée par plusieurs idées : 
+- Un robot qui permet de cartographier les pieces d'une maison et d'y mesurer differentes métrique (temperature et humidité)
+- un appareil qui permet d'afficher des dashboard et de les personnalisé
+- un robot qui permet de jouer au Black Jack
 
-### B. Sprint Review 
-a chaque fin de sprint, nous présentons notre avancer au professeur
+### Sprint 2 : 
+nous nous sommes fixé sur l'idée d'une serre connecté. une fois le theme choisis, nous avons commencer a rédigé les Epic et US.
 
-### C. Sprint Retrospective (+responsable)
-Nous organisons une réunion en fin de sprint pour faire un récap de ce qu'il s'est bien et mal passé. Nous regardons si notre estimation de vélocité était correcte ou s'il faut la changer.
+#### EPIC / US : 
+<img width="1604" height="1000" alt="image" src="https://github.com/user-attachments/assets/4901587b-8b43-4f9f-be67-9a7a03e5469d" />  
+
+#### Planing Poker : 
+une fois les US et TT bien définit, nous nous sommes lancé dans le Planing Poker et avons défini les US et TT a faire en priorité.  
+<img width="1920" height="800" alt="image" src="https://github.com/user-attachments/assets/8628b387-a34d-41c8-8b76-601b8789ac64" /> 
+
+Malheureusement, nous n'avons pas eu le temps de finir, donc nous avons reporter nos Objectif pour le Sprint 3.
+
+### Sprint 3 : 
+
 
 ---
 
