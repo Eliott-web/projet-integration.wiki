@@ -12,6 +12,13 @@ Et pour finir, j'ai dû faire de l'impression 3D pour fixer le moteur à la serr
 
 ***
 
+## Analyse : 
+En tant qu'utilisateur, j'ai besoin de pouvoir ouvrir et fermer la fenêtre à distance.  
+En tant qu'utilisateur, j'ai besoin que la fenêtre s'ouvre automatiquement quand un seuil d'humidité ou de température est dépassé.  
+En tant qu'utilisateur, j'ai besoin que la fenêtre s'ouvre la nuit et se referme le jour si les conditions le permettent.
+
+***
+
 ## Timing : 
 À cause d'un grand manque d'organisation du groupe, nous avons réellement commencé le travail qu'au 2ème sprint.  
 J'ai donc commencé la réalisation de ces US qu'au début du 3ème sprint.
