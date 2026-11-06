@@ -7,8 +7,8 @@ J'ai choisi de faire la gestion des fenêtres, ce qui regroupe 2 US très simila
 L'aération de la serre est une chose très importante pour le projet. Durant le planning poker, nous y avons donc mis une importance de 110, mais après la réunion avec le client [du 21/10](https://github.com/Eliott-web/projet-integration/wiki/Wiki_universel#r%C3%A9union-du-mercredi-2110), il nous a prévenu que réguler le taux d'humidité et la température était essentiel pour la santé des plantes.
 
 ### Les différents domaines des US : 
-Ces US nécessite de l'électronique pour l'utilisation des moteurs. On doit aussi pouvoir utiliser MQTT pour faire le lien entre le backend et le Raspberry.  
-Et pour finir, j'ai dû faire de l'impression 3D pour fixer le moteur à la serre.
+Ces US nécessite de l'électronique pour l'utilisation des moteurs.  
+On doit aussi pouvoir utiliser MQTT pour faire le lien entre le backend et le Raspberry.  
 
 ***
 
@@ -125,9 +125,6 @@ def angle_to_percent (angle) :
   return start + angle_as_percent
 ```
 
-### Fixage sur la serre.
-Maintenant que tout est prêt, il ne me reste plus qu'à imprimer un support pour le moteur qui lui permettrait de se fixer à la serre et donc d'ouvrir les fenêtres sans bouger.
-
 ***
 
 ## Problèmes rencontrés : 
@@ -135,16 +132,19 @@ J'ai été confronté à beaucoup de bugs durant le développement de la V1, ce 
 
 Par après, quand j'ai dû me lancer dans ma configuration du MQTT, j'ai encore été confronté à beaucoup de problèmes. J'ai été contraint de réapprendre ce que je croyais déjà comprendre de Mosquitto.  
 
-Pour la V2 du programme, j'ai dû y intégrer MQTT. À nouveau, tout n'a pas fonctionné du premier coup. je me suis donc aidé de plusieurs sources mais qui n'utilisaient pas les mêmes méthodes, ce qui m'a valu pas mal d'erreurs et de temps à troubleshooter les problèmes. ***De plus, après l'utilisation de MQTT dans le code, le servomoteur a commencé à avoir des spasmes quand il attendait de recevoir des commandes.*** 
+Pour la V2 du programme, j'ai dû y intégrer MQTT. À nouveau, tout n'a pas fonctionné du premier coup. je me suis donc aidé de plusieurs sources mais qui n'utilisaient pas les mêmes méthodes, ce qui m'a valu pas mal d'erreurs et de temps à troubleshooter les problèmes.  
 
-***Et pour finir, j'ai dû me lancer dans l'impression 3D, à laquelle je n'avais jamais touché avant. J'ai donc dû consacré un temps considérable à apprendre la modélisation 3D et à prendre en main les outils de modélisation.***
+De plus, après l'utilisation de MQTT dans le code, le servomoteur a commencé à avoir des spasmes quand il attendait de recevoir des commandes.  
+Malheureusement, je n'ai pas encore trouvé de solutions, mais j'ai des pistes à explorer. Par problème de temps, j'ai préféré laisser ce petit problème pour consacrer plus de temps aux autres US et TT du projet.
+
+***
 
 ## Temps : 
-L'estimation du temps à l'origine était de 5h pour l'ouverture et la fermeture des fenêtres. Cependant, on n'avait pas pris en compte pas mal de choses comme : mettre en place le MQTT et l'impression de pièces pour fixer le moteur à la serre.
+L'estimation du temps à l'origine était de 5h pour l'ouverture et la fermeture des fenêtres. Cependant, on n'avait pas pris en compte la mise en place de MQTT.
 
-Pour la réalisation du code et du MQTT, j'en ai eu pour 7h30. Cependant, pour la finalisation de mon US, l'apprentissage de l'impression 3D et la réalisation du modèle m'aura pris un temps considérable (h). 
+Pour la réalisation du code, j'en ai eu pour 5h et la mise en place du MQTT m'aura pris 1h30. Pour faire fonctionner le MQTT avec le code python, ça m'aura pris environ 2h.
 
-Donc la réalisation complète de mon US m'aura pris ...h, donc ...h de plus que l'estimation de départ (5 h). 
+Donc la réalisation complète de mon US m'aura pris 8h30, donc 3h30 de plus que l'estimation de départ (5 h). 
 
 ## Utilisation des sources et de l'IA : 
 Pour mon US perso, j'ai essayé de me renseigner le plus possible sur internet et d'éviter d'utiliser l'IA. Mais pour m'aider dans les tâches de troubleshooting et la configuration de MQTT, je me suis aidé de l'IA tout en cherchant aussi par moi-même des solutions à mes problèmes.
