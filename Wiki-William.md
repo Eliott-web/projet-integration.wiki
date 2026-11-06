@@ -146,6 +146,12 @@ Pour la réalisation du code, j'en ai eu pour 5h et la mise en place du MQTT m'a
 
 Donc la réalisation complète de mon US m'aura pris 8h30, donc 3h30 de plus que l'estimation de départ (5 h). 
 
+***
+
+## Vidéo : 
+
+***
+
 ## Utilisation des sources et de l'IA : 
 Pour mon US perso, j'ai essayé de me renseigner le plus possible sur internet et d'éviter d'utiliser l'IA. Mais pour m'aider dans les tâches de troubleshooting et la configuration de MQTT, je me suis aidé de l'IA tout en cherchant aussi par moi-même des solutions à mes problèmes.
 
