@@ -23,6 +23,10 @@ En tant qu'utilisateur, j'ai besoin que la fenêtre s'ouvre la nuit et se referm
 À cause d'un grand manque d'organisation du groupe, nous avons réellement commencé le travail qu'au 2ème sprint.  
 J'ai donc commencé la réalisation de ces US qu'au début du 3ème sprint.
 
+Grâce aux vacances au milieu du sprint, le plus gros du travail réalisé se fut à ce moment-là. J'ai donc pu faire les dernières finalisations à la fin du sprint 3.
+
+***
+
 ## Etapes réalisées : 
 En premier lieu, je me suis renseigné sur les servomoteurs. Énormément de sources étaient pour du micropython et non du python basique. Une fois trouvée une doc utilisable, j'ai réalisé le branchement de la doc et j'ai commencé à faire des tests pour voir ce que je pouvais faire avec.  
 <img width="476" height="317" alt="image" src="https://github.com/user-attachments/assets/bf6263b7-7e02-49cc-853e-297948c197ee" />
