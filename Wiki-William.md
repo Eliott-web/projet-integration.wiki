@@ -153,6 +153,7 @@ Donc la réalisation complète de mon US m'aura pris 8h30, donc 3h30 de plus que
 ***
 
 ## Vidéo : 
+[lien vers teams](https://ephec.sharepoint.com/:v:/r/sites/2026T3042Projetdintgration-G4-Serre/Documents%20partages/[WilliamStevant_G4_Gerer_les_fenetres_issue18et25.mp4](https://ephec.sharepoint.com/:v:/r/sites/2026T3042Projetdintgration-G4-Serre/Documents%20partages/WilliamStevant_G4_Gerer_les_fenetres_issue18et25.mp4?d=wd24fb9b67a4542d4b23f75186c36fc10&csf=1&web=1&e=R51vxA)?d=wd24fb9b67a4542d4b23f75186c36fc10&csf=1&web=1&e=R51vxA)
 
 ***
 
