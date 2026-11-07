@@ -153,7 +153,13 @@ Donc la réalisation complète de mon US m'aura pris 8h30, donc 3h30 de plus que
 ***
 
 ## Vidéo : 
-[lien vers teams](https://ephec.sharepoint.com/:v:/r/sites/2026T3042Projetdintgration-G4-Serre/Documents%20partages/[WilliamStevant_G4_Gerer_les_fenetres_issue18et25.mp4](https://ephec.sharepoint.com/:v:/r/sites/2026T3042Projetdintgration-G4-Serre/Documents%20partages/WilliamStevant_G4_Gerer_les_fenetres_issue18et25.mp4?d=wd24fb9b67a4542d4b23f75186c36fc10&csf=1&web=1&e=R51vxA)?d=wd24fb9b67a4542d4b23f75186c36fc10&csf=1&web=1&e=R51vxA)
+[Voir channel](https://teams.cloud.microsoft/l/channel/19%3A9PFCFFKL31zpuVUBXu8A2JhTgsaLssBIgqBe8loz0gA1%40thread.tacv2/[G4-Serre](https://teams.cloud.microsoft/l/channel/19%3A9PFCFFKL31zpuVUBXu8A2JhTgsaLssBIgqBe8loz0gA1%40thread.tacv2/G4-Serre?groupId=8c46ef1b-6d98-4b65-9616-2cca822029c4&tenantId=21936fc0-be19-4e1b-ad89-4def5c23b4cb&ngc=true)?groupId=8c46ef1b-6d98-4b65-9616-2cca822029c4&tenantId=21936fc0-be19-4e1b-ad89-4def5c23b4cb&ngc=true) privé du groupe 4
+* `0:00` : démo de la US 
+* `0:27` : le backlog 
+* `1:27` : les tâches de la US dans le gestionnaire de tâches 
+* `2:05` : les commits liés à la US 
+* `2:47` : Une explication technique détaillée du fonctionnement de la US 
+* `6:15` : ce qui a été mis en place pour tester
 
 ***
 
