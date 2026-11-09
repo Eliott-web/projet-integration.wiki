@@ -45,7 +45,7 @@ print(temperature)
 ```
 
 
-### [Deuxième code :](https://github.com/Eliott-web/projet-integration/commit/a9f88c8c36c984bcaaab997ec8439e077db82237)
+### [Deuxième code :](https://github.com/Eliott-web/projet-integration/commit/ae2825270516631586c36629e04bde53fc5914a3)
 Pour la deuxième version du code, j'ai changé de libraire et j'ai utilisé RPi.GPIO. Là j'ai pu avoir des résultat et j'ai pu récupérer mes première température en boucle. Dans le code j'ai aussi cacher les messages d'erreur.
 ```python
 import RPi.GPIO as GPIO
