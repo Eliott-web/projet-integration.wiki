@@ -79,25 +79,22 @@ finally:
 ***
 
 ## Problèmes rencontrés : 
-
+J'ai du apprendre le MQTT car j'avais du mal à l'utiliser et puis le 2ème problème rencontré est que le raspberry et le capteur DHT11 ne fonctionnait plus donc je n'ai pas pu finir mon US perso
 
 ***
 
 ## Temps : 
-
+J'ai bossé 2h sur le code python et le fonctionnement du raspberry ensuit pour la page web et la finalisation du code python avec MQTT j'ai travaillé pendant 3h.
 
 ***
 
 ## Vidéo : 
+[Vidéo US perso](https://ephec.sharepoint.com/sites/2026T3042Projetdintgration-G4-Serre/_layouts/15/stream.aspx?id=%2Fsites%2F2026T3042Projetdintgration%2DG4%2DSerre%2FDocuments%20partages%2FUS%5Fperso%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ed3a9bb56%2D5a03%2D4ae4%2Da99b%2Da678a082c3ef)
 
 ***
 
 ## Utilisation des sources et de l'IA : 
-
-
-***
-
-***
+J'ai utilisé l'IA pour me renseigné sur certaine partie de mon US perso et pour essayer de regler des problèmes même si certains n'ont pas pu être débloqué.
 
 ***
 
