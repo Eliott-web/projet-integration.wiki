@@ -26,7 +26,7 @@ L'architecture repose sur plusieurs éléments complémentaires :
 ### 2.1 Schéma Entité-Association
 <img width="820" height="659" alt="image" src="https://github.com/user-attachments/assets/38c0feef-6468-4f57-afb6-03cd7f4b68a4" />
 
-### 2.1 Schéma Relationnel
+### 2.2 Schéma Relationnel
 <img width="1132" height="618" alt="image" src="https://github.com/user-attachments/assets/a70fdb5e-8d71-4283-b2ef-fad8d09991a2" />
 
 ## 3. Détail technique
