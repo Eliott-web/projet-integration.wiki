@@ -2,7 +2,8 @@
 J'ai choisi de faire la gestion de la pompe, ce qui regroupe 2 US très similaires :
 - Gérer l'allumage de la pompe [#26](https://github.com/Eliott-web/projet-integration/issues/26)
 - Gérer le changement de sens de la pompe [#27](https://github.com/Eliott-web/projet-integration/issues/27)
-- Utilisation Manuelle de la pompe [#43]()
+- Utilisation Manuelle de la pompe [#43](https://github.com/Eliott-web/projet-integration/issues/43)
+
 La pompe est l'élément central de la serre (à l'exception des plantes bien entendu). Elle sert à arroser l'ensemble des plantes par le biais d'un bac, avec un type d'arrosage similaire à celui des pouponnières à plantes de l'UCL.
  
 Cet arrosage est dit « en marée » : il s'effectue en remplissant, puis en vidant un bac d'arrosage dans lequel reposent les pots des plantes, percés à leur base. L'eau remonte alors par capillarité dans les pots. Cette technique a l'avantage de ne pas noyer les plantes en submergeant brusquement les racines, et d'éviter de mouiller la partie supérieure des plantes.
