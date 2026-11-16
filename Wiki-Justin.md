@@ -46,5 +46,6 @@ En tant qu'utilisateur, j'ai besoin que la pompe puisse tourner dans l'autre sen
 Total: 4h
 
 J'ai d'abord essayé de faire changer de sens le moteur avec les transistors les test (non concluent) m'ont pris environt 2h
-Je me suis rappelé de mon projet au hackathon qui utilisant un pont en H, j'ai récupéré celui de mon projet et ait modifié mon code et schéma de circuit ce qui ma prit environ 2h
+Je me suis rappelé de mon projet au hackathon qui utilisant un pont en H, j'ai récupéré celui de mon projet et ait modifié mon code et schéma de circuit ce qui ma prit environ 2h.
+J'ai troubleshoot mon circuit et mon code pendant 3h avant de d'arriver à la conclusion que le controleur de circuit était cassé.
 Au final je me suis rabattu sur une solution manuelle avec un switch car le pcb controlleur de moteur est cassé.
