@@ -47,3 +47,4 @@ Total: 4h
 
 J'ai d'abord essayé de faire changer de sens le moteur avec les transistors les test (non concluent) m'ont pris environt 2h
 Je me suis rappelé de mon projet au hackathon qui utilisant un pont en H, j'ai récupéré celui de mon projet et ait modifié mon code et schéma de circuit ce qui ma prit environ 2h
+Au final je me suis rabattu sur une solution manuelle avec un switch car le pcb controlleur de moteur est cassé.
