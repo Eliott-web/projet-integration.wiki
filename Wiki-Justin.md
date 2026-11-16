@@ -43,7 +43,7 @@ En tant qu'utilisateur, j'ai besoin que la pompe puisse tourner dans l'autre sen
 - Pour les tests, un bouton poussoir est branché entre GPIO27 (pin 13) et GND (pin 14), avec la résistance de pull-up interne.
 
 # Temps:
-Total: 4h
+Total: 7h
 
 J'ai d'abord essayé de faire changer de sens le moteur avec les transistors les test (non concluent) m'ont pris environt 2h
 Je me suis rappelé de mon projet au hackathon qui utilisant un pont en H, j'ai récupéré celui de mon projet et ait modifié mon code et schéma de circuit ce qui ma prit environ 2h.
