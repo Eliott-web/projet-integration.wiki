@@ -43,6 +43,9 @@ En tant qu'utilisateur, j'ai besoin que la pompe puisse tourner dans l'autre sen
 - Alimentation 12 V sur le bornier d'alimentation moteur du Pmod, masse reliée à celle du Pi.
 - Pompe sur le bornier moteur.
 - Pour les tests, un bouton poussoir est branché entre GPIO27 (pin 13) et GND (pin 14), avec la résistance de pull-up interne.
+# circuit activation de pompe:
+<img width="975" height="615" alt="image" src="https://github.com/user-attachments/assets/9aef44c4-b768-44de-a4c5-a4624aef2bb4" />
+
 
 # Temps:
 Total: 7h
