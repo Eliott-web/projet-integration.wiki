@@ -18,7 +18,7 @@ En tant qu'utilisateur, je veux pouvoir voir la température
 ***
 
 ## Timing : 
-À cause d'un problème d'organisation de notre groupe, j'ai commencé à faire mon US perso lors du sprint 3
+À cause d'un problème d'organisation de notre groupe, j'ai commencé à faire mon US perso fin du sprint 2, début du sprint 3.
 
 
 ***
