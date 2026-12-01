@@ -1,6 +1,6 @@
 # [Création du schéma de la base de donnée + implémentation]
 
-> **Statut :** Validé/en cours  
+> **Statut :** Validé 
 > **Auteur(s) :** Gaylor  
 > **Dernière mise à jour :** 09/11/26  
 
