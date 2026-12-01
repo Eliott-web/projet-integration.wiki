@@ -11,7 +11,7 @@
 - **OUEDRAOGO Boinzemwendé Grâce**
 - **SAUVENIÈRE Eliott**
 - **STEVANT William**
-- **LAMAND Gaylor**
+- **LAMAND Gaylor** || [Zarkrun](https://github.com/Zarkrun)
 
 ### Liens utiles
 
@@ -182,19 +182,34 @@ Comment sont prévus à l'avance les échanges dans le groupe, quels sont les ry
 
 ## 8) 🏗️ Architecture Schémas
 
-Expliquer comment votre projet est construit (ajouter des points si utile).
+_Expliquer comment votre projet est construit (ajouter des points si utile)._
 
 ### A. Schémas
 
 Quels sont vos schémas de fonctionnement, vos schémas réseaux, électronique, DB, UML, etc...
 
+**Schéma entité-association :** 
+Ce schéma représente les différents éléments de notre serre, comme les plantes, les capteurs, les arrosages et les mesures, ainsi que les liens entre eux.
+
+<img width="820" height="659" alt="image" src="https://github.com/user-attachments/assets/0fa8c114-3437-4a1b-ae79-43c85eedde5c" />
+
+**Schéma entité-relationnel :**
+Ce schéma montre comment les informations de la serre sont organisées dans la base de données, avec les différentes tables, leurs attributs et les relations entre elles.
+
+<img width="1132" height="618" alt="image" src="https://github.com/user-attachments/assets/869bb07b-8de2-4675-b539-463cf9ce6de1" />
+
+
 ### B. Structure de l'application
 
-Expliquer comment votre application est structurée
+_Expliquer comment votre application est structurée_
+
+Notre application est composée d'une serre connectée à un Raspberry Pi. Des capteurs DHT11 mesurent la température et l'humidité. Une pompe permet d'arroser les plantes et un moteur contrôle l'ouverture de la fenêtre pour aérer la serre.
+
+Tous ces composants sont reliés au Raspberry Pi, qui héberge également notre site web. Celui-ci permet de consulter les données en temps réel et de contrôler manuellement les différents éléments de la serre si nécessaire. En temps normal, tout fonctionne automatiquement grâce à un système de gestion programmé.
 
 ### C. Base de données
 
-Expliquer comment votre DB est concue
+La base de données a déjà été expliqué dans [wiki_gaylor](https://github.com/Eliott-web/projet-integration/wiki/wiki-Gaylor)
 
 ### D. API
 
