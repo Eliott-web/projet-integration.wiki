@@ -198,6 +198,8 @@ Ce schéma montre comment les informations de la serre sont organisées dans la 
 
 <img width="1132" height="618" alt="image" src="https://github.com/user-attachments/assets/869bb07b-8de2-4675-b539-463cf9ce6de1" />
 
+**Schéma électronique :**
+<img width="1551" height="626" alt="image" src="https://github.com/user-attachments/assets/dabae44c-2472-4fbd-9e7f-e972272e969c" />
 
 ### B. Structure de l'application
 
