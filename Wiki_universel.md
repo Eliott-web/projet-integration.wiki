@@ -252,20 +252,151 @@ Tout document utile pour bien comprendre le projet.
 ---
 
 ## 9) 🧪 Testing
+Nous avons réalisé les tests à partir du Sprint 5, juste avant la phase d’hébergement du projet. Nous n’avions malheureusement pas prévu suffisamment de tests dès le début du développement, alors qu’il est recommandé de les intégrer progressivement dans chaque sprint.
 
 ### A. Test unitaires + code covergage
+Les tests unitaires permettent de vérifier isolément le fonctionnement de certaines fonctions du serveur.
+
+Nous avons principalement utilisé Jest avec ts-jest. Ces tests permettent notamment de vérifier :
+
+- la validation des réglages d’automatisation de la fenêtre ;
+- les limites des seuils de température et d’humidité ;
+- les décisions d’ouverture ou de fermeture de la fenêtre ;
+- le comportement dans une plage normale.
+
+et le test coverage lui permet de verifier le pourcentage de code verifier.
+```
+❯ npm run test:unit
+
+> test:unit
+> jest --runInBand --coverage
+
+ PASS  tests/unit/windowAutomation.test.ts
+  windowAutomation
+    ✓ valide des réglages horaires corrects (2 ms)
+    ✓ rejette des horaires invalides (1 ms)
+    ✓ ouvre au-dessus du seuil de température
+    ✓ ferme en-dessous du seuil de température (1 ms)
+    ✓ ouvre au-dessus du seuil d'humidité
+    ✓ ne décide pas dans la plage normale (1 ms)
+
+-|---------|----------|---------|---------|-------------------
+ | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-|---------|----------|---------|---------|-------------------
+ |   12.15 |    11.86 |     3.5 |   12.96 |                   
+  |       0 |        0 |       0 |       0 |                   
+   |       0 |        0 |       0 |       0 | 2-395             
+  |       0 |        0 |       0 |       0 |                   
+   |       0 |        0 |       0 |       0 | 1-61              
+  |   18.06 |    16.94 |    4.54 |   19.85 |                   
+   |   33.33 |        0 |       0 |      35 | 24-30,34-39,43-70 
+   |       0 |        0 |       0 |       0 | 1-106             
+   |   20.56 |    13.79 |       0 |    21.8 | ...94,298,302-305 
+   |       0 |        0 |       0 |       0 | 1-203             
+   |   32.14 |        0 |       0 |   32.14 | ...5,29-62,67-101 
+   |   39.02 |    49.36 |   36.36 |   43.83 | ...95-198,202-203 
+   |      28 |        0 |       0 |   33.33 | ...29,33-36,40-42 
+-|---------|----------|---------|---------|-------------------
+Test Suites: 1 passed, 1 total
+Tests:       6 passed, 6 total
+Snapshots:   0 total
+Time:        2.138 s
+Ran all test suites.
+```
 
 ### B. Tests d'intégration
+B. Tests d’intégration
+Les tests d’intégration permettent de vérifier la communication entre plusieurs composants du projet.
+
+Nous avons utilisé Jest et Supertest pour tester les routes HTTP du backend, notamment :
+
+- la réponse de la route principale ;
+- la récupération de l’état de la fenêtre ;
+- le refus des commandes de fenêtre invalides ;
+- les réponses au format JSON.
+
+```
+npm run test:integration
+
+> test:integration
+> jest --runInBand --config jest.integration.config.js
+
+ PASS  tests/integration/app.routes.test.ts
+  routes HTTP
+    ✓ répond sur la route racine (34 ms)
+    ✓ refuse une commande de fenêtre invalide (13 ms)
+    ✓ retourne la dernière commande de fenêtre (3 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       3 passed, 3 total
+Snapshots:   0 total
+Time:        1.775 s, estimated 2 s
+Ran all test suites.
+```
+Ces tests permettent de vérifier que le serveur Express reçoit correctement les requêtes, valide les données et renvoie une réponse adaptée.
 
 ### C. Tests End 2 End
+Nous avons utilisé Playwright pour tester l’interface de contrôle de la fenêtre. Le scénario réalise notamment les actions suivantes :
+
+1. ouvrir l’application ;
+2. accéder à la page /fenetre ;
+3. vérifier l’affichage du titre ;
+4. cliquer sur le bouton « Ouvrir » ;
+5. vérifier que l’état affiché indique que la fenêtre est ouverte.
+Les données du backend sont simulées pendant ce test afin de ne pas dépendre du broker MQTT ou du matériel.
+```
+npm run test:e2e
+
+> test:e2e
+> playwright test
+
+
+Running 1 test using 1 worker
+
+  ✓  1 tests/e2e/fenetre.spec.ts:3:1 › affiche la page fenêtre et envoie une commande (478ms)
+
+  1 passed (1.0s)
+```
 
 ### D. Tests physiques
+Les tests physiques sont nécessaires pour vérifier le fonctionnement réel des composants électroniques : moteurs, servomoteurs, capteurs, pompe et alimentation.
+
+Nous avons également préparé des tests avec pytest afin de vérifier la logique du moteur sur la couche logicielle. Ces tests utilisent des simulations de GPIO et des objets factices afin de vérifier :
+
+- la conversion d’un angle en pourcentage ;
+- l’initialisation de deux moteurs ;
+- la séquence de démarrage et d’arrêt.
+```
+npm run test:physical
+
+> test:physical
+> python3 -m pytest -q elec/tests
+
+...                                          [100%]
+3 passed in 0.01s
+```
 
 ### E. Bilan
+Nous avons réalisé des tests unitaires, des tests d’intégration, des tests End 2 End et préparé des tests pour la partie électronique.
 
-Qu'avez-vous réalisé comme tests ? Quand ? Comment ? De Quel type ? Que lest votre point de vue ?
-Nous n'avons malheureusement pas pris le temps de faire des testes au debut du develeppement comme ce qui est conseiller.  
-nous avons donc commencer a réaliser les testes au sprint 5, juste avant de passer a l'hebergement
+Cette approche nous a permis de vérifier plusieurs aspects importants :
+
+- la validité des réglages d’automatisation ;
+- les décisions prises selon les températures et les humidités ;
+- les réponses des routes du serveur ;
+- l’interaction avec la page de contrôle de la fenêtre ;
+- la logique de conversion utilisée par les moteurs.
+
+Les tests unitaires permettent de détecter rapidement une erreur dans une fonction précise. Les tests d’intégration vérifient les interactions internes du backend. Les tests End 2 End permettent de valider le parcours utilisateur réel. Enfin, les tests physiques permettent de vérifier que les composants électroniques réagissent correctement.
+
+Nous sommes conscients que la campagne de tests aurait dû commencer plus tôt dans le développement. Le projet a toutefois permis de comprendre l’importance des tests et de mettre en place une base pouvant être complétée dans les prochains sprints.
+
+**Résultats obtenus :**
+- Tests unitaires Jest : 6 tests réussis
+- Tests d’intégration HTTP : 3 tests réussis
+- Tests Python de la couche moteur : 3 tests réussis
+- Test Playwright : 1 test réussi
+- Build du client et du serveur : réussi
 
 ---
 
