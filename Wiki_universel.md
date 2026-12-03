@@ -303,6 +303,7 @@ Snapshots:   0 total
 Time:        2.138 s
 Ran all test suites.
 ```
+<img width="1919" height="479" alt="image" src="https://github.com/user-attachments/assets/8a8dfcc6-8b74-4da9-9ca4-7bf7b84a6451" />
 
 ### B. Tests d'intégration
 B. Tests d’intégration
@@ -434,13 +435,17 @@ Quels outils utiles avez-vous utilisés pour gérer votre projet ? Comment ?
 ---
 
 ## 13) 🇪🇺 GDPR
-nous avons fait le choix de faire un hebergement directement sur le raspberry, donc toutes les données sont directement stoquer chez le client et ne sont envoyer nul part d'autre.  
-en garentissent qu'aucune donner n'est recupere, nous ne rencontrons aucun probleme avec le RGPD.
+Nous avons fait le choix de faire un hébergement directement sur le Raspberry, donc toutes les données sont directement stockées chez le client et ne sont envoyées nulle part d'autre.  
+En garantissant qu'aucune donnée n'est récupérée, nous ne rencontrons aucun problème avec le RGPD.
 
 ---
 
 ## 14) 🌱 RSE
-
+Suite à la présentation sur l'accessibilité durant le cours de déontologie et RSE, nous avons essayé de rendre notre site le plus accessible possible à l'aide de différentes règles vues en cours : 
+- le site doit être totalement utilisable au clavier
+- la structure HTML est bien organisée
+- nous avons mis un contraste de 3 voir 4.5 pour les éléments importants
+- les pages sont bien définies en fr pour que le narrateur prenne le bon accent
 
 ---
 
