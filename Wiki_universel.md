@@ -144,7 +144,21 @@ une fois les US et TT bien définit, nous nous sommes lancé dans le Planing Pok
 Malheureusement, nous n'avons pas eu le temps de finir, donc nous avons reporter nos Objectif pour le Sprint 3.
 
 ### Sprint 3 : 
+- moteur pour fenetre
+- pompe
+- config MQTT sur raspberry
+- construction de la serre
+- réu client
+- temperature et humidité
 
+### Sprint 4 : 
+- affichage de l'état des fenetre
+- automatisation de la fenetre
+
+### Sprint 5 : 
+- automatisation pompe
+- lumiere 
+- automatisation
 
 ---
 
