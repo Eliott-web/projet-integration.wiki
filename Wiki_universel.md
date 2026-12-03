@@ -222,12 +222,51 @@ Ce schéma montre comment les informations de la serre sont organisées dans la 
 <img width="2017" height="1324" alt="image" src="https://github.com/user-attachments/assets/87a8cc03-8452-4a8b-9eec-90256c76f96a" />
 
 ### B. Structure de l'application
+Notre application est basée sur une serre connectée autour d’un Raspberry Pi. Celui-ci constitue le cœur du système : il récupère les mesures des capteurs, transmet les données au backend, héberge l’application web et communique avec les actionneurs.
 
-_Expliquer comment votre application est structurée_
+#### Équipements utilisés
+La serre contient plusieurs composants : 
+- des capteurs **DHT11** pour mesurer la température et l’humidité ;
+- une **pompe** permettant d’arroser automatiquement ou manuellement les plantes ;
+- des **servo moteurs** permettant d’ouvrir ou de fermer la fenêtre afin d’aérer la serre ;
+- une **Barre LED 24v** automatisable selon les horaires programmés ;
+- un **Raspberry Pi** assurant le contrôle des composants et l’hébergement des différents services.
 
-Notre application est composée d'une serre connectée à un Raspberry Pi. Des capteurs DHT11 mesurent la température et l'humidité. Une pompe permet d'arroser les plantes et un moteur contrôle l'ouverture de la fenêtre pour aérer la serre.
+#### Fonctionnement général
+Tous les composants sont reliés au Raspberry Pi. Les capteurs transmettent régulièrement leurs mesures, puis celles-ci sont traitées et enregistrées par le système. Elles peuvent ensuite être consultées depuis l’interface web.
 
-Tous ces composants sont reliés au Raspberry Pi, qui héberge également notre site web. Celui-ci permet de consulter les données en temps réel et de contrôler manuellement les différents éléments de la serre si nécessaire. En temps normal, tout fonctionne automatiquement grâce à un système de gestion programmé.
+La partie électronique utilise principalement le langage **Python** afin d’interagir avec les GPIO du Raspberry Pi. Elle reçoit également les commandes provenant du réseau grâce au protocole **MQTT**, qui permet la communication entre les différents composants.
+
+#### Architecture du site web
+Le site web est composé de trois principales parties : 
+- le **frontend**, développé avec React et TypeScript, permet d’afficher les mesures et d’envoyer les commandes ;
+- le **backend**, développé avec Express et TypeScript, traite les demandes, communique avec MQTT et gère les automatismes ;
+- la **base de données**, utilisée pour enregistrer certaines données telles que les mesures, l’historique et les informations concernant les plantes.
+
+Le frontend communique avec le backend à travers une API HTTP. Le backend communique lui-même avec les composants physiques grâce au broker MQTT. Les données sont stockées dans une base **PostgreSQL**.
+
+#### Automatisation
+Le fonctionnement automatique est assuré par plusieurs services présents sur le backend : 
+- la température et l’humidité peuvent déclencher l’ouverture ou la fermeture de la fenêtre ;
+- la pompe peut être activée selon les réglages d’arrosage configurés ;
+- l’éclairage peut être contrôlé selon des horaires définis ;
+- certaines actions sont également réalisées à partir d’intervalles temporels configurables.
+
+Ces automatismes peuvent être désactivés ou modifiés depuis l’interface web. Les utilisateurs peuvent aussi envoyer des commandes manuelles pour la fenêtre, la pompe ou l’éclairage.
+
+#### Interface utilisateur
+L’application web permet notamment : 
+- de consulter les températures ;
+- de consulter les taux d’humidité ;
+- de contrôler manuellement la fenêtre ;
+- de contrôler la pompe ;
+- de gérer l’éclairage ;
+- d’ajouter ou de supprimer des plantes ;
+- de consulter l’historique des mesures et des commandes ;
+- de modifier les paramètres des différents automatismes ;
+- de consulter les notifications liées aux actions réalisées.
+
+En fonctionnement normal, les composants agissent automatiquement selon les seuils et horaires configurés. L’interface permet donc principalement de surveiller le système et d’intervenir manuellement en cas de besoin.
 
 ### C. Base de données
 
