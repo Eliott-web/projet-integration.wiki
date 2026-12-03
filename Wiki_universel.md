@@ -219,7 +219,7 @@ Ce schéma montre comment les informations de la serre sont organisées dans la 
 <img width="1132" height="618" alt="image" src="https://github.com/user-attachments/assets/869bb07b-8de2-4675-b539-463cf9ce6de1" />
 
 **Schéma électronique :**
-<img width="2017" height="724" alt="image" src="https://github.com/user-attachments/assets/87a8cc03-8452-4a8b-9eec-90256c76f96a" />
+<img width="2027" height="751" alt="image" src="https://github.com/user-attachments/assets/51b5beec-2511-46b0-bb6c-187d839fcf51" />
 
 ### B. Structure de l'application
 Notre application est basée sur une serre connectée autour d’un Raspberry Pi. Celui-ci constitue le cœur du système : il récupère les mesures des capteurs, transmet les données au backend, héberge l’application web et communique avec les actionneurs.
