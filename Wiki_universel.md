@@ -149,16 +149,20 @@ Malheureusement, nous n'avons pas eu le temps de finir, donc nous avons reporter
 - config MQTT sur raspberry
 - construction de la serre
 - réu client
-- temperature et humidité
+- temperature et humidité  
+mettre ce qui a été et pas été
 
 ### Sprint 4 : 
 - affichage de l'état des fenetre
-- automatisation de la fenetre
+- automatisation de la fenetre  
+mettre ce qui a été et pas été
 
 ### Sprint 5 : 
 - automatisation pompe
 - lumiere 
 - automatisation
+- graph avec les donné de la db  
+mettre ce qui a été et pas été
 
 ---
 
@@ -168,9 +172,11 @@ Pour le développement de notre projet, nous utilisons plusieurs technologies co
 ### DEV :
 React constitue notre bibliothèque principale pour le développement de l'interface utilisateur, tandis que Sequelize nous permet de gérer les interactions avec la base de données. Nous utilisons également TypeScript pour bénéficier d'un typage plus strict et améliorer la fiabilité du code.
 Pour la communication entre le frontend et le backend, nous avons opté pour une API REST. Swagger nous permet de documenter cette API et de faciliter son utilisation. Enfin, nous utilisons Jest pour effectuer nos tests et vérifier le bon fonctionnement de notre code.
+Nous avons choisi ces outils car nous sommes déjà tous à l'aise avec ces technologies grâce au cours de dev3.  
 
 ### Electronique :
-Pour la partie électronique de notre projet, nous utilisons Python pour le développement des différents programmes et la gestion des composants électroniques. Nous utilisons également le protocole MQTT pour assurer la communication et l'échange de données entre les composants électroniques et notre site web.
+Nous avons utilisé un Raspberry Pi Zéro pour avoir un microcontrôleur qui ne chauffe pas trop et qui ne consomme pas trop.
+Pour la communication entre le site web et l'électronique, nous avons choisi d'utiliser MQTT avec mosquitto car c'est relativement simple à mettre en place et que nous avons appris ça en cours.
 
 ---
 
@@ -258,6 +264,8 @@ Tout document utile pour bien comprendre le projet.
 ### E. Bilan
 
 Qu'avez-vous réalisé comme tests ? Quand ? Comment ? De Quel type ? Que lest votre point de vue ?
+Nous n'avons malheureusement pas pris le temps de faire des testes au debut du develeppement comme ce qui est conseiller.  
+nous avons donc commencer a réaliser les testes au sprint 5, juste avant de passer a l'hebergement
 
 ---
 
@@ -295,14 +303,13 @@ Quels outils utiles avez-vous utilisés pour gérer votre projet ? Comment ?
 ---
 
 ## 13) 🇪🇺 GDPR
-
-Les réflexions et les mesures mises en place dans le contexte du GDPR. (En lien notamment avec le cours de droit.)
+nous avons fait le choix de faire un hebergement directement sur le raspberry, donc toutes les données sont directement stoquer chez le client et ne sont envoyer nul part d'autre.  
+en garentissent qu'aucune donner n'est recupere, nous ne rencontrons aucun probleme avec le RGPD.
 
 ---
 
 ## 14) 🌱 RSE
 
-Réflexions, analyses et actions dans le cadre du cours de Mme Hecquet.
 
 ---
 
