@@ -143,7 +143,7 @@ une fois les US et TT bien définit, nous nous sommes lancé dans le Planing Pok
 
 Malheureusement, nous n'avons pas eu le temps de finir, donc nous avons reporter nos Objectif pour le Sprint 3.
 
-# a completer
+# A COMPLETER
 ### Sprint 3 : 
 - moteur pour fenetre
 - pompe
@@ -266,7 +266,7 @@ L’application web permet notamment :
 
 En fonctionnement normal, les composants agissent automatiquement selon les seuils et horaires configurés. L’interface permet donc principalement de surveiller le système et d’intervenir manuellement en cas de besoin.
 
-# a completer
+# A COMPLETER
 ### C. Base de données
 
 La base de données a déjà été expliqué dans [wiki_gaylor](https://github.com/Eliott-web/projet-integration/wiki/wiki-Gaylor)
@@ -440,7 +440,7 @@ Nous sommes conscients que la campagne de tests aurait dû commencer plus tôt d
 ---
 
 ## 10) 🔐 Sécurité
-# a realiser
+# A REALISER
 Un document expliquant la mise en place de la sécurité doit être fourni et joint au wiki, repenant :
 
 - Analyse de sécurité, quels sont les risques, les contre-mesures, quels éléments à sécuriser, code, serveur, logicielle, DB, autres…
@@ -451,7 +451,7 @@ Un document expliquant la mise en place de la sécurité doit être fourni et jo
 ---
 
 ## 11) ☁️ Hébergement ‐ Déploiement
-# a realiser
+# A REALISER
 Expliqer l'hébergement de votre application. (Comment est-ce hébergé, quelles configuration, comment le mettre en place, ...)
 
 Expliqer le déploiement de votre application.
@@ -459,7 +459,7 @@ Expliqer le déploiement de votre application.
 ---
 
 ## 12) ⚙️ Devops ‐ CI CD ‐ Outils
-# a realiser (piste : sonarqube)
+# A REALISER (piste : sonarqube)
 Montrer que vous avez utiliser des PR.
 
 Montrer que vous aves un pipeline, qui teste automatiquement.
@@ -488,19 +488,19 @@ Suite à la présentation sur l'accessibilité durant le cours de déontologie e
 ---
 
 ## 15) ⭐ A mettre en avant
-# a completer
+# A COMPLETER
 Les aspects du projet à bien mettre en valeur, parce que vous avez beaucoup travaillé dessus, parce que c'était complexe ou original, parce que vous en êtes fiers.
 
 ---
 
 ## 16) 📦 Manuel d'installation
-# a completer
+# A COMPLETER
 Comment faire pour installer votre projet. **(Pas un manuel d'utilisation !)**
 
 ---
 
 ## 17) 📚 Ressources
-# a completer
+# A COMPLETER
 Dès que vous utilisez une ressource, l'indiquer ici.
 
 Qu'il s'agisse d'un site web, d'un livre, d'une vidéo, …
