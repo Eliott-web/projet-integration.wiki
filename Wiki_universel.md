@@ -201,9 +201,6 @@ Comment sont prévus à l'avance les échanges dans le groupe, quels sont les ry
 ---
 
 ## 8) 🏗️ Architecture Schémas
-
-_Expliquer comment votre projet est construit (ajouter des points si utile)._
-
 ### A. Schémas
 
 Quels sont vos schémas de fonctionnement, vos schémas réseaux, électronique, DB, UML, etc...
