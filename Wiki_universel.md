@@ -214,7 +214,7 @@ Cette organisation permet de rendre le code plus lisible, modulaire et maintenab
 
 **Linter et conventions de code**
 
-Le linter utilisé dans le projet est à préciser en fonction de notre configuration. Pour un environnement JavaScript/TypeScript, ESLint constitue une solution adaptée pour détecter les erreurs potentielles et appliquer des règles de qualité de code.
+Nous avons utilisé Pylint comme linter pour analyser notre code Python, détecter les erreurs potentielles et vérifier le respect des conventions de programmation. Cela nous permet de garder un code propre, cohérent et facile à maintenir.
 
 **Tests et validation**
 
