@@ -473,8 +473,11 @@ Quels outils utiles avez-vous utilisés pour gérer votre projet ? Comment ?
 ---
 
 ## 13) 🇪🇺 GDPR
-Nous avons fait le choix de faire un hébergement directement sur le Raspberry, donc toutes les données sont directement stockées chez le client et ne sont envoyées nulle part d'autre.  
-En garantissant qu'aucune donnée n'est récupérée, nous ne rencontrons aucun problème avec le RGPD.
+
+Notre application utilise une architecture hybride, avec un hébergement local sur Raspberry Pi et une base de données PostgreSQL hébergée sur Supabase. Afin de respecter les exigences du RGPD, nous veillons à privilégier un hébergement européen, à sécuriser l'accès aux données grâce à des mécanismes d'authentification et de contrôle des accès, et à limiter les informations stockées au strict nécessaire.
+
+Conformément à l'article 28 du RGPD, nous intervenons en tant que sous-traitant pour le compte du propriétaire de la serre, qui agit en tant que responsable du traitement. Supabase agit quant à lui en tant que sous-traitant ultérieur pour l'hébergement et le traitement des données (base de données PostgreSQL, authentification et stockage).&#x20;
+
 
 ---
 
