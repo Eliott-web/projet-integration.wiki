@@ -168,12 +168,20 @@ mettre ce qui a été et pas été
 ---
 
 ## 6) 💻 Technologies
-Pour le développement de notre projet, nous utilisons plusieurs technologies complémentaires. 
 
 ### DEV :
-React constitue notre bibliothèque principale pour le développement de l'interface utilisateur, tandis que Sequelize nous permet de gérer les interactions avec la base de données. Nous utilisons également TypeScript pour bénéficier d'un typage plus strict et améliorer la fiabilité du code.
-Pour la communication entre le frontend et le backend, nous avons opté pour une API REST. Swagger nous permet de documenter cette API et de faciliter son utilisation. Enfin, nous utilisons Jest pour effectuer nos tests et vérifier le bon fonctionnement de notre code.
-Nous avons choisi ces outils car nous sommes déjà tous à l'aise avec ces technologies grâce au cours de dev3.  
+### Technologies et outils utilisés
+
+- **React :** bibliothèque principale utilisée pour développer l'interface utilisateur (frontend).
+- **Sequelize :** ORM utilisé pour gérer les interactions avec la base de données.
+- **TypeScript :** permet de bénéficier d'un typage strict et d'améliorer la fiabilité et la maintenabilité du code.
+- **API REST :** assure la communication entre le frontend et le backend.
+- **Swagger :** permet de documenter l'API REST et de faciliter son utilisation.
+- **Jest :** framework utilisé pour réaliser des tests automatisés et vérifier le bon fonctionnement du code.
+
+**Choix technologiques :**
+
+Nous avons choisi ces technologies car nous les connaissons déjà et les avons utilisées durant le cours de développement 3 (DEV3). Cela nous permet de nous appuyer sur des connaissances communes, de gagner du temps et de nous concentrer davantage sur le développement du projet.
 
 ### Electronique :
 Nous avons utilisé un Raspberry Pi Zéro pour avoir un microcontrôleur qui ne chauffe pas trop et qui ne consomme pas trop.
@@ -188,7 +196,32 @@ Nous accordons une très grande importance à la communication. Nous échangeons
 
 ### B. Organisation du code
 
-Comment votre code est-il organisé ? Quel linter est utilisé ? Quelles références ou paramétrages utilisez-vous pour votre code ?
+**Structure du projet**
+
+Nous avons organisé notre projet en trois dossiers principaux afin de séparer clairement les différentes parties de l'application et de faciliter le travail collaboratif :
+
+- **`elec/`** : contient les éléments liés à la partie électronique du projet.
+- **`server/`** : contient le code du serveur et la logique du back-end, notamment la gestion des données et les interactions avec les autres services.
+- **`client/`** : contient le code du front-end, responsable de l'interface utilisateur et des interactions avec celle-ci.
+
+Pour structurer notre code, nous nous appuyons sur le modèle **MVC (Model-View-Controller)**, qui permet de séparer les responsabilités :
+
+- **Model :** gestion des données et de leur logique.
+- **View :** affichage et interface utilisateur.
+- **Controller :** gestion des requêtes et coordination entre les modèles et les vues.
+
+Cette organisation permet de rendre le code plus lisible, modulaire et maintenable, tout en facilitant la répartition du travail entre les membres de l'équipe.
+
+**Linter et conventions de code**
+
+Le linter utilisé dans le projet est à préciser en fonction de notre configuration. Pour un environnement JavaScript/TypeScript, ESLint constitue une solution adaptée pour détecter les erreurs potentielles et appliquer des règles de qualité de code.
+
+**Tests et validation**
+
+Nous utilisons **Jest** comme framework de tests automatisés. Il nous permet de vérifier le bon fonctionnement des différentes parties de notre application, de détecter les régressions et de limiter l'apparition de bugs lors des modifications du code.
+
+Les tests participent ainsi à garantir la fiabilité et la stabilité du projet tout au long de son développement.
+
 
 ### C. Git
 
@@ -197,7 +230,15 @@ Nous utilisons également GitHub pour héberger notre dépôt et faciliter le su
 
 ### D. Organisation du groupe
 
-Comment sont prévus à l'avance les échanges dans le groupe, quels sont les rythmes des réunions et des discussions ?
+Nous avons choisi Discord comme plateforme centrale pour organiser le travail et faciliter la communication entre les membres de l'équipe.
+
+Nous avons essayé de suivre au maximum les principes de la méthodologie Agile, notamment Scrum, en mettant en place :
+- Sprint Planning : définition des objectifs et répartition des tâches au début de chaque sprint.
+- Daily Scrum : échanges réguliers pour faire le point sur l'avancement, les difficultés rencontrées et les prochaines étapes.
+- Sprint Review : présentation du travail réalisé à la fin de chaque sprint.
+- Sprint Retrospective : bilan de chaque sprint afin d'identifier les points positifs, les problèmes rencontrés et les améliorations possibles.
+- Product Backlog : centralisation des fonctionnalités et des tâches à réaliser.
+- Répartition des tâches : attribution des responsabilités entre les membres de l'équipe.
 
 ---
 
