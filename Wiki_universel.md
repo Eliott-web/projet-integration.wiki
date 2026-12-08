@@ -440,14 +440,45 @@ Nous sommes conscients que la campagne de tests aurait dû commencer plus tôt d
 ---
 
 ## 10) 🔐 Sécurité
-# A REALISER
-Un document expliquant la mise en place de la sécurité doit être fourni et joint au wiki, repenant :
 
-- Analyse de sécurité, quels sont les risques, les contre-mesures, quels éléments à sécuriser, code, serveur, logicielle, DB, autres…
-- Résultats et interprétation des analyses de sécurité avec des outils adéquats.
+### A. Périmètre à sécuriser
 
-> **Un diagramme de flux de données est attendu**
+Le système comporte plusieurs surfaces d'attaque qu'il faut protéger de bout en bout :
 
+* **Matériel & OS (Raspberry Pi et PC backend) :** accès physique, comptes utilisateurs par défaut, ports réseau ouverts, pare-feu, mises à jour système.
+* **Protocole et transport (MQTT et Internet) :** interception du trafic (sniffing), usurpation d'identité (spoofing), modification des messages en transit (Man-in-the-Middle), déni de service (DoS).
+* **Logiciel & Code (script capteur, broker MQTT, backend PC) :** identifiants en dur dans le code, absence de validation des données entrantes, dépendances vulnérables, gestion des erreurs et des logs.
+* **Base de données (DB) :** accès non autorisé, injection, exposition réseau directe, absence de sauvegarde ou de chiffrement.
+* **Autres éléments :** clés API, mots de passe, certificats, variables d'environnement (`.env`), journalisation et surveillance.
+
+---
+
+## 2. Analyse des risques et contre-mesures
+
+| Élément / Flux | Risque principal | Impact | Contre-mesures à mettre en place |
+| :--- | :--- | :--- | :--- |
+| **Flux MQTT (Capteur → Broker → Backend)** | Interception ou injection de fausses mesures capteur | Élevé | Activer l'authentification (nom d'utilisateur / mot de passe), restreindre les *topics* (ACL)|
+| **Backend PC** | Compromission du poste ou exécution de code malveillant | Élevé | Activer le pare-feu local, exécuter le service avec un compte non-administrateur, valider le format et les plages de valeurs des données reçues (ex. température cohérente). |
+| **Base de données (DB)** | Fuite ou altération des données stockées | Critique | Appliquer le principe du moindre privilège (utilisateur dédié uniquement à l'insertion/lecture nécessaire), désactiver l'accès public si possible, activer le chiffrement et les sauvegardes. |
+| **Code source & secrets** | Fuite de mots de passe ou clés dans le dépôt Git | Élevé | Stocker les secrets dans des variables d'environnement ou un gestionnaire de secrets, ajouter `.env` et les clés privées dans `.gitignore`, scanner le dépôt. |
+| **Systèmes (Raspberry Pi & PC)** | Exploitation de failles connues ou accès SSH par force brute | Moyen à Élevé | Mettre à jour les paquets régulièrement, désactiver l'authentification SSH par mot de passe au profit des clés SSH, limiter les tentatives de connexion. |
+
+---
+Diagramme de flux :
+
+```mermaid
+flowchart LR
+    subgraph Local [Réseau Local]
+        C[Capteur / Raspberry Pi] -->|Publication MQTT| B[Broker MQTT]
+        B -->|Abonnement MQTT| PC[Backend PC]
+    end
+
+    subgraph Externe [Cloud / Distante]
+        I((Internet)) -->|Stockage| DB[(Base de données)]
+    end
+
+    PC -->|Requête HTTPS / SQL| I
+```
 ---
 
 ## 11) ☁️ Hébergement ‐ Déploiement
