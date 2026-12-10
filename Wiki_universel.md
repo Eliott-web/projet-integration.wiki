@@ -553,16 +553,32 @@ Conformément à l'article 28 du RGPD, nous intervenons en tant que sous-traitan
 
 ---
 
-## 14) 🌱 RSE
+## 14) RSE
 Suite à la présentation sur l'accessibilité durant le cours de déontologie et RSE, nous avons essayé de rendre notre site le plus accessible possible à l'aide de différentes règles vues en cours : 
-- le site doit être totalement utilisable au clavier
-- la structure HTML est bien organisée
-- nous avons mis un contraste de 3 voir 4.5 pour les éléments importants
-- les pages sont bien définies en fr pour que le narrateur prenne le bon accent
+
+Dans le cadre de notre projet, nous avons voulu mettre en avant l'ODD 12 (Consommation et production responsable) puisque la serre connectée permet de produire chez sois des aromates et pousse de légumineuse.
+
+Notre projet s'inscrit dans l'économie circulaire:
+
+- éco-conception: production locale d'arômate, conception sobre du site web (peu d'image et arrêt automatique des élément consomateur d'énergie) et utilisation de plastique non pétro-sourcé (PLA).
+
+- extraction des ressources: suivit de la consommation d'eau.
+
+- recyclage: réutilisation de matériaux: réservoir fait avec bouteille, tuyau de récupération, certain composant électronique sont de seconde main.
+
+Nous avons modifié notre site web afin d'améliorer l'accessibilité de ce dernier sur la navigation de le dashboard du projet.
+
+- La langue de la page stipulée en fr pour que le narrateur prenne le bon accent
+- Chaque élément de couleur est doublée d’un texte (“CONNECTÉ”, “NON CONNECTÉ”, “Capteur actif”) ; icônes décoratives en aria-hidden
+- Chaque champ des pages Contrôle et Plantes a un label ou un aria-label
+- “Aller au contenu principal” est le premier élément atteint par Tab ; le test Playwright fenetre.spec.ts le vérifie
+- Focus visible: Contour plein de 2 à 3 px sur les 14 premiers éléments tabulés du tableau de bord
+- Messages d’état et d’erreur annoncés: Au moins vingt zones role="alert", role="status" ou aria-live
+- Titres et repères: Un h1 par page, header, nav nommée, main, footer
 
 ---
 
-## 15) ⭐ A mettre en avant
+## 15) A mettre en avant
 # A COMPLETER
 Les aspects du projet à bien mettre en valeur, parce que vous avez beaucoup travaillé dessus, parce que c'était complexe ou original, parce que vous en êtes fiers.
 
