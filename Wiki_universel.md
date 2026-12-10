@@ -555,11 +555,13 @@ Conformément à l'article 28 du RGPD, nous intervenons en tant que sous-traitan
 ## 14) RSE
 Suite à la présentation sur l'accessibilité durant le cours de déontologie et RSE, nous avons essayé de rendre notre site le plus accessible possible à l'aide de différentes règles vues en cours : 
 
+Les cible principales les personnes qui ne possède pas de jardin mais qui voudrait avoir la possibilité de s'occuper de plantes utiles et pour les personne qui ne sont pas toujours présent pour s'occuper le leur plante et aimerait un moyen de s'en occuper à distance.
+ 
 Dans le cadre de notre projet, nous avons voulu mettre en avant l'ODD 12 (Consommation et production responsable) puisque la serre connectée permet de produire chez sois des aromates et pousse de légumineuse.
 
 Notre projet s'inscrit dans l'économie circulaire:
 
-- éco-conception: production locale d'arômate, conception sobre du site web (peu d'image et arrêt automatique des élément consomateur d'énergie) et utilisation de plastique non pétro-sourcé (PLA).
+- éco-conception: production locale d'aromate, conception sobre du site web (peu d'image et arrêt automatique des élément consommateur d'énergie) et utilisation de plastique non pétro-sourcé (PLA).
 
 - extraction des ressources: suivit de la consommation d'eau.
 
