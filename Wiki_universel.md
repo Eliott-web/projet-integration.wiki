@@ -8,7 +8,6 @@
 
 - **AERTS Justin** | Caribouspatial
 - **KINET Rayan**
-- **OUEDRAOGO Boinzemwendé Grâce**
 - **SAUVENIÈRE Eliott**
 - **STEVANT William**
 - **LAMAND Gaylor** || [Zarkrun](https://github.com/Zarkrun)
