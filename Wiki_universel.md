@@ -6,9 +6,9 @@
 
 ### Membres du groupe
 
-- **AERTS Justin** | Caribouspatial
+- **AERTS Justin** || Caribouspatial
 - **KINET Rayan**
-- **SAUVENIÈRE Eliott**
+- **SAUVENIÈRE Eliott** || [Eliott-web](https://github.com/Eliott-web)
 - **STEVANT William**
 - **LAMAND Gaylor** || [Zarkrun](https://github.com/Zarkrun)
 
