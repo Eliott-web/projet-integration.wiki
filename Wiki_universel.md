@@ -6,10 +6,10 @@
 
 ### Membres du groupe
 
-- **AERTS Justin** || Caribouspatial
-- **KINET Rayan**
+- **AERTS Justin** || [Caribouspatial](https://github.com/Caribouspatial)
+- **KINET Rayan** || [RayanKLEBOSS](https://github.com/RayanKLEBOSS)
 - **SAUVENIÈRE Eliott** || [Eliott-web](https://github.com/Eliott-web)
-- **STEVANT William**
+- **STEVANT William** || [Wiwi-Stevant](https://github.com/Wiwi-Stevant)
 - **LAMAND Gaylor** || [Zarkrun](https://github.com/Zarkrun)
 
 ### Liens utiles
