@@ -67,7 +67,7 @@ Le fonctionnement souhaité peut être représenté de la manière suivante :
 ```mermaid
 flowchart TD
     A[Capteur DHT11] --> B[Raspberry Pi]
-    B --> C[Programme Python]
+    B --> C[Code Python]
     C --> D[Broker MQTT]
     D --> E[Interface web]
     E --> F[Utilisateur]
